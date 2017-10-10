@@ -49,6 +49,7 @@ android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.input.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.inputhost.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.pan.profile.action.CONNECTION_STATE_CHANGED
+android.bluetooth.pbap.profile.action.CONNECTION_STATE_CHANGED
 android.content.pm.action.SESSION_COMMITTED
 android.hardware.action.NEW_PICTURE
 android.hardware.action.NEW_VIDEO
