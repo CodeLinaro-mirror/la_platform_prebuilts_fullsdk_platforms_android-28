@@ -46,8 +46,8 @@ android.bluetooth.devicepicker.action.LAUNCH
 android.bluetooth.headset.action.VENDOR_SPECIFIC_HEADSET_EVENT
 android.bluetooth.headset.profile.action.AUDIO_STATE_CHANGED
 android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED
+android.bluetooth.hiddevice.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.input.profile.action.CONNECTION_STATE_CHANGED
-android.bluetooth.inputhost.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.pan.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.pbap.profile.action.CONNECTION_STATE_CHANGED
 android.content.pm.action.SESSION_COMMITTED

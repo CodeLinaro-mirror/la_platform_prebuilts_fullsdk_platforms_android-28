@@ -121,6 +121,7 @@ android.settings.DATE_SETTINGS
 android.settings.DEVICE_INFO_SETTINGS
 android.settings.DISPLAY_SETTINGS
 android.settings.DREAM_SETTINGS
+android.settings.FINGERPRINT_ENROLL
 android.settings.HARD_KEYBOARD_SETTINGS
 android.settings.HOME_SETTINGS
 android.settings.IGNORE_BACKGROUND_DATA_RESTRICTIONS_SETTINGS
