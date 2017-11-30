@@ -11,6 +11,7 @@ parcelable android.telephony.IccOpenLogicalChannelResponse;
 parcelable android.telephony.NeighboringCellInfo;
 parcelable android.telephony.ModemActivityInfo;
 parcelable android.telephony.UiccAccessRule;
+parcelable android.telephony.data.DataProfile;
 parcelable android.telephony.euicc.DownloadableSubscription;
 parcelable android.telephony.euicc.EuiccInfo;
 parcelable android.location.Location;

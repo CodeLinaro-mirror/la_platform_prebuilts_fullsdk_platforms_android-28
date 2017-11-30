@@ -3,6 +3,7 @@ android.hardware.audio.output
 android.hardware.audio.pro
 android.hardware.bluetooth
 android.hardware.bluetooth_le
+android.hardware.broadcastradio
 android.hardware.camera
 android.hardware.camera.any
 android.hardware.camera.autofocus
@@ -46,6 +47,7 @@ android.hardware.sensor.relative_humidity
 android.hardware.sensor.stepcounter
 android.hardware.sensor.stepdetector
 android.hardware.telephony
+android.hardware.telephony.carrierlock
 android.hardware.telephony.cdma
 android.hardware.telephony.gsm
 android.hardware.touchscreen
