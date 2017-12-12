@@ -37,6 +37,7 @@ android.intent.action.CREATE_SHORTCUT
 android.intent.action.DELETE
 android.intent.action.DIAL
 android.intent.action.DISMISS_ALARM
+android.intent.action.DISMISS_TIMER
 android.intent.action.EDIT
 android.intent.action.EVENT_REMINDER
 android.intent.action.FACTORY_TEST
