@@ -6369,6 +6369,7 @@
 		<method name="isBackupServiceEnabled(Landroid/content/ComponentName;)Z" since="26"/>
 		<method name="isCallerApplicationRestrictionsManagingPackage()Z" since="24" deprecated="26"/>
 		<method name="isDeviceOwnerApp(Ljava/lang/String;)Z" since="18"/>
+		<method name="isEphemeralUser(Landroid/content/ComponentName;)Z" since="28"/>
 		<method name="isLockTaskPermitted(Ljava/lang/String;)Z" since="21"/>
 		<method name="isLogoutEnabled()Z" since="28"/>
 		<method name="isManagedProfile(Landroid/content/ComponentName;)Z" since="24"/>
@@ -6986,6 +6987,8 @@
 		<method name="&lt;init>(Landroid/net/Uri;)V"/>
 		<method name="addAction(Landroid/app/PendingIntent;Landroid/app/slice/Slice;)Landroid/app/slice/Slice$Builder;"/>
 		<method name="addAction(Landroid/app/PendingIntent;Landroid/app/slice/Slice;Ljava/lang/String;)Landroid/app/slice/Slice$Builder;"/>
+		<method name="addBundle(Landroid/os/Bundle;Ljava/lang/String;Ljava/util/List;)Landroid/app/slice/Slice$Builder;"/>
+		<method name="addBundle(Landroid/os/Bundle;Ljava/lang/String;[Ljava/lang/String;)Landroid/app/slice/Slice$Builder;"/>
 		<method name="addColor(ILjava/lang/String;Ljava/util/List;)Landroid/app/slice/Slice$Builder;" deprecated="28"/>
 		<method name="addColor(ILjava/lang/String;[Ljava/lang/String;)Landroid/app/slice/Slice$Builder;" deprecated="28"/>
 		<method name="addHints(Ljava/util/List;)Landroid/app/slice/Slice$Builder;"/>
@@ -7010,6 +7013,7 @@
 		<implements name="android/os/Parcelable"/>
 		<method name="&lt;init>()V"/>
 		<method name="getAction()Landroid/app/PendingIntent;"/>
+		<method name="getBundle()Landroid/os/Bundle;"/>
 		<method name="getColor()I" deprecated="28"/>
 		<method name="getFormat()Ljava/lang/String;"/>
 		<method name="getHints()Ljava/util/List;"/>
@@ -7023,6 +7027,7 @@
 		<method name="hasHint(Ljava/lang/String;)Z"/>
 		<field name="CREATOR"/>
 		<field name="FORMAT_ACTION"/>
+		<field name="FORMAT_BUNDLE"/>
 		<field name="FORMAT_COLOR" deprecated="28"/>
 		<field name="FORMAT_IMAGE"/>
 		<field name="FORMAT_INT"/>
@@ -42480,6 +42485,21 @@
 		<extends name="java/lang/Object"/>
 		<implements name="android/os/Parcelable"/>
 		<method name="getSpanTypeId()I"/>
+	</class>
+	<class name="android/text/PremeasuredText" since="28">
+		<extends name="java/lang/Object"/>
+		<implements name="android/text/Spanned"/>
+		<method name="&lt;init>()V"/>
+		<method name="build(Ljava/lang/CharSequence;Landroid/text/TextPaint;Landroid/text/TextDirectionHeuristic;)Landroid/text/PremeasuredText;"/>
+		<method name="build(Ljava/lang/CharSequence;Landroid/text/TextPaint;Landroid/text/TextDirectionHeuristic;II)Landroid/text/PremeasuredText;"/>
+		<method name="getEnd()I"/>
+		<method name="getPaint()Landroid/text/TextPaint;"/>
+		<method name="getParagraphCount()I"/>
+		<method name="getParagraphEnd(I)I"/>
+		<method name="getParagraphStart(I)I"/>
+		<method name="getStart()I"/>
+		<method name="getText()Ljava/lang/CharSequence;"/>
+		<method name="getTextDir()Landroid/text/TextDirectionHeuristic;"/>
 	</class>
 	<class name="android/text/Selection" since="1">
 		<extends name="java/lang/Object"/>
