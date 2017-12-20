@@ -199,4 +199,3 @@ android.speech.tts.TTS_QUEUE_PROCESSING_COMPLETED
 android.speech.tts.engine.TTS_DATA_INSTALLED
 android.telephony.action.DEFAULT_SMS_SUBSCRIPTION_CHANGED
 android.telephony.action.DEFAULT_SUBSCRIPTION_CHANGED
-android.telephony.action.SUBSCRIPTION_CARRIER_IDENTITY_CHANGED

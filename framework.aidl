@@ -63,7 +63,6 @@ parcelable android.app.admin.NetworkEvent;
 parcelable android.app.admin.SystemUpdatePolicy;
 parcelable android.app.admin.PasswordMetrics;
 interface android.app.slice.ISliceManager;
-interface android.app.slice.ISliceListener;
 parcelable android.print.PrintDocumentInfo;
 parcelable android.print.PageRange;
 parcelable android.print.PrintAttributes;
