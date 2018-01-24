@@ -5,6 +5,7 @@ android.app.action.ACTION_PASSWORD_EXPIRING
 android.app.action.ACTION_PASSWORD_FAILED
 android.app.action.ACTION_PASSWORD_SUCCEEDED
 android.app.action.APPLICATION_DELEGATION_SCOPES_CHANGED
+android.app.action.APP_BLOCK_STATE_CHANGED
 android.app.action.DEVICE_ADMIN_DISABLED
 android.app.action.DEVICE_ADMIN_DISABLE_REQUESTED
 android.app.action.DEVICE_ADMIN_ENABLED
@@ -87,15 +88,18 @@ android.intent.action.DREAMING_STOPPED
 android.intent.action.DROPBOX_ENTRY_ADDED
 android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE
 android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE
+android.intent.action.FACTORY_RESET
 android.intent.action.FETCH_VOICEMAIL
 android.intent.action.GTALK_CONNECTED
 android.intent.action.GTALK_DISCONNECTED
 android.intent.action.HEADSET_PLUG
 android.intent.action.HEADSET_PLUG
 android.intent.action.INPUT_METHOD_CHANGED
+android.intent.action.INTENT_FILTER_NEEDS_VERIFICATION
 android.intent.action.LOCALE_CHANGED
 android.intent.action.LOCKED_BOOT_COMPLETED
 android.intent.action.MANAGE_PACKAGE_STORAGE
+android.intent.action.MASTER_CLEAR_NOTIFICATION
 android.intent.action.MEDIA_BAD_REMOVAL
 android.intent.action.MEDIA_BUTTON
 android.intent.action.MEDIA_CHECKING
@@ -128,9 +132,11 @@ android.intent.action.PACKAGE_VERIFIED
 android.intent.action.PHONE_STATE
 android.intent.action.PROVIDER_CHANGED
 android.intent.action.PROXY_CHANGE
+android.intent.action.QUERY_PACKAGE_RESTART
 android.intent.action.REBOOT
 android.intent.action.SCREEN_OFF
 android.intent.action.SCREEN_ON
+android.intent.action.SIM_STATE_CHANGED
 android.intent.action.TIMEZONE_CHANGED
 android.intent.action.TIME_SET
 android.intent.action.TIME_TICK
@@ -149,6 +155,7 @@ android.media.action.CLOSE_AUDIO_EFFECT_CONTROL_SESSION
 android.media.action.HDMI_AUDIO_PLUG
 android.media.action.MICROPHONE_MUTE_CHANGED
 android.media.action.OPEN_AUDIO_EFFECT_CONTROL_SESSION
+android.media.tv.action.CHANNEL_BROWSABLE_REQUESTED
 android.media.tv.action.INITIALIZE_PROGRAMS
 android.media.tv.action.PREVIEW_PROGRAM_ADDED_TO_WATCH_NEXT
 android.media.tv.action.PREVIEW_PROGRAM_BROWSABLE_DISABLED
@@ -176,6 +183,7 @@ android.net.wifi.supplicant.STATE_CHANGE
 android.nfc.action.ADAPTER_STATE_CHANGED
 android.os.action.DEVICE_IDLE_MODE_CHANGED
 android.os.action.POWER_SAVE_MODE_CHANGED
+android.provider.Telephony.SECRET_CODE
 android.provider.Telephony.SIM_FULL
 android.provider.Telephony.SMS_CB_RECEIVED
 android.provider.Telephony.SMS_DELIVER
@@ -195,5 +203,10 @@ android.speech.tts.TTS_QUEUE_PROCESSING_COMPLETED
 android.speech.tts.engine.TTS_DATA_INSTALLED
 android.telephony.action.DEFAULT_SMS_SUBSCRIPTION_CHANGED
 android.telephony.action.DEFAULT_SUBSCRIPTION_CHANGED
+android.telephony.action.REFRESH_SUBSCRIPTION_PLANS
+android.telephony.action.SIM_APPLICATION_STATE_CHANGED
+android.telephony.action.SIM_CARD_STATE_CHANGED
+android.telephony.action.SIM_SLOT_STATUS_CHANGED
 android.telephony.action.SUBSCRIPTION_CARRIER_IDENTITY_CHANGED
+android.telephony.euicc.action.NOTIFY_CARRIER_SETUP
 android.telephony.euicc.action.OTA_STATUS_CHANGED
