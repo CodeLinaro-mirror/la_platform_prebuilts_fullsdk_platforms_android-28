@@ -7,6 +7,7 @@
 	<class name="android/Manifest$permission" since="1">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
+		<field name="ACCEPT_HANDOVER" since="28"/>
 		<field name="ACCESS_CHECKIN_PROPERTIES"/>
 		<field name="ACCESS_COARSE_LOCATION"/>
 		<field name="ACCESS_FINE_LOCATION"/>
@@ -82,7 +83,6 @@
 		<field name="FACTORY_TEST"/>
 		<field name="FLASHLIGHT" removed="24"/>
 		<field name="FORCE_BACK" removed="23"/>
-		<field name="FOREGROUND_SERVICE" since="28"/>
 		<field name="FOTA_UPDATE" removed="4"/>
 		<field name="GET_ACCOUNTS"/>
 		<field name="GET_ACCOUNTS_PRIVILEGED" since="23"/>
@@ -1871,6 +1871,7 @@
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
 		<field name="accessibilityActionContextClick" since="23"/>
+		<field name="accessibilityActionHideTooltip" since="28"/>
 		<field name="accessibilityActionMoveWindow" since="26"/>
 		<field name="accessibilityActionScrollDown" since="23"/>
 		<field name="accessibilityActionScrollLeft" since="23"/>
@@ -1879,6 +1880,7 @@
 		<field name="accessibilityActionScrollUp" since="23"/>
 		<field name="accessibilityActionSetProgress" since="24"/>
 		<field name="accessibilityActionShowOnScreen" since="23"/>
+		<field name="accessibilityActionShowTooltip" since="28"/>
 		<field name="addToDictionary" since="3"/>
 		<field name="autofill" since="26"/>
 		<field name="background"/>
@@ -6319,6 +6321,7 @@
 		<method name="onReadyForUserInitialization(Landroid/content/Context;Landroid/content/Intent;)V" since="23" deprecated="24"/>
 		<method name="onSecurityLogsAvailable(Landroid/content/Context;Landroid/content/Intent;)V" since="24"/>
 		<method name="onSystemUpdatePending(Landroid/content/Context;Landroid/content/Intent;J)V" since="23"/>
+		<method name="onTransferAffiliatedProfileOwnershipComplete(Landroid/content/Context;Landroid/os/UserHandle;)V" since="28"/>
 		<method name="onTransferOwnershipComplete(Landroid/content/Context;Landroid/os/PersistableBundle;)V" since="28"/>
 		<method name="onUserAdded(Landroid/content/Context;Landroid/content/Intent;Landroid/os/UserHandle;)V" since="26"/>
 		<method name="onUserRemoved(Landroid/content/Context;Landroid/content/Intent;Landroid/os/UserHandle;)V" since="26"/>
@@ -6340,7 +6343,7 @@
 		<field name="DEVICE_ADMIN_META_DATA"/>
 		<field name="EXTRA_DISABLE_WARNING"/>
 		<field name="EXTRA_LOCK_TASK_PACKAGE" since="21"/>
-		<field name="EXTRA_TRANSFER_OWNER_ADMIN_EXTRAS_BUNDLE" since="28"/>
+		<field name="EXTRA_TRANSFER_OWNERSHIP_ADMIN_EXTRAS_BUNDLE" since="28"/>
 		<field name="SUPPORT_TRANSFER_OWNERSHIP_META_DATA" since="28"/>
 	</class>
 	<class name="android/app/admin/DeviceAdminService" since="26">
@@ -6430,6 +6433,7 @@
 		<method name="getStorageEncryption(Landroid/content/ComponentName;)Z" since="11"/>
 		<method name="getStorageEncryptionStatus()I" since="11"/>
 		<method name="getSystemUpdatePolicy()Landroid/app/admin/SystemUpdatePolicy;" since="23"/>
+		<method name="getTransferOwnershipBundle()Landroid/os/PersistableBundle;" since="28"/>
 		<method name="getTrustAgentConfiguration(Landroid/content/ComponentName;Landroid/content/ComponentName;)Ljava/util/List;" since="23"/>
 		<method name="getUserRestrictions(Landroid/content/ComponentName;)Landroid/os/Bundle;" since="24"/>
 		<method name="getWifiMacAddress(Landroid/content/ComponentName;)Ljava/lang/String;" since="24"/>
@@ -10964,6 +10968,7 @@
 		<field name="FEATURE_BLUETOOTH_LE" since="18"/>
 		<field name="FEATURE_CAMERA" since="7"/>
 		<field name="FEATURE_CAMERA_ANY" since="17"/>
+		<field name="FEATURE_CAMERA_AR" since="28"/>
 		<field name="FEATURE_CAMERA_AUTOFOCUS" since="7"/>
 		<field name="FEATURE_CAMERA_CAPABILITY_MANUAL_POST_PROCESSING" since="21"/>
 		<field name="FEATURE_CAMERA_CAPABILITY_MANUAL_SENSOR" since="21"/>
@@ -22026,6 +22031,41 @@
 		<field name="QUALITY_LOW"/>
 		<field name="QUALITY_MEDIUM"/>
 	</class>
+	<class name="android/media/DataSourceDesc" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="getEndPosition()J"/>
+		<method name="getFileDescriptor()Ljava/io/FileDescriptor;"/>
+		<method name="getFileDescriptorLength()J"/>
+		<method name="getFileDescriptorOffset()J"/>
+		<method name="getId()J"/>
+		<method name="getMedia2DataSource()Landroid/media/Media2DataSource;"/>
+		<method name="getStartPosition()J"/>
+		<method name="getType()I"/>
+		<method name="getUri()Landroid/net/Uri;"/>
+		<method name="getUriContext()Landroid/content/Context;"/>
+		<method name="getUriCookies()Ljava/util/List;"/>
+		<method name="getUriHeaders()Ljava/util/Map;"/>
+		<field name="LONG_MAX"/>
+		<field name="TYPE_CALLBACK"/>
+		<field name="TYPE_FD"/>
+		<field name="TYPE_NONE"/>
+		<field name="TYPE_URI"/>
+	</class>
+	<class name="android/media/DataSourceDesc$Builder" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="&lt;init>(Landroid/media/DataSourceDesc;)V"/>
+		<method name="build()Landroid/media/DataSourceDesc;"/>
+		<method name="setDataSource(Landroid/content/Context;Landroid/net/Uri;)Landroid/media/DataSourceDesc$Builder;"/>
+		<method name="setDataSource(Landroid/content/Context;Landroid/net/Uri;Ljava/util/Map;Ljava/util/List;)Landroid/media/DataSourceDesc$Builder;"/>
+		<method name="setDataSource(Landroid/media/Media2DataSource;)Landroid/media/DataSourceDesc$Builder;"/>
+		<method name="setDataSource(Ljava/io/FileDescriptor;)Landroid/media/DataSourceDesc$Builder;"/>
+		<method name="setDataSource(Ljava/io/FileDescriptor;JJ)Landroid/media/DataSourceDesc$Builder;"/>
+		<method name="setEndPosition(J)Landroid/media/DataSourceDesc$Builder;"/>
+		<method name="setId(J)Landroid/media/DataSourceDesc$Builder;"/>
+		<method name="setStartPosition(J)Landroid/media/DataSourceDesc$Builder;"/>
+	</class>
 	<class name="android/media/DeniedByServerException" since="18">
 		<extends name="android/media/MediaDrmException"/>
 		<method name="&lt;init>(Ljava/lang/String;)V"/>
@@ -22307,6 +22347,13 @@
 		<method name="onJetNumQueuedSegmentUpdate(Landroid/media/JetPlayer;I)V"/>
 		<method name="onJetPauseUpdate(Landroid/media/JetPlayer;I)V"/>
 		<method name="onJetUserIdUpdate(Landroid/media/JetPlayer;II)V"/>
+	</class>
+	<class name="android/media/Media2DataSource" since="28">
+		<extends name="java/lang/Object"/>
+		<implements name="java/io/Closeable"/>
+		<method name="&lt;init>()V"/>
+		<method name="getSize()J"/>
+		<method name="readAt(J[BII)I"/>
 	</class>
 	<class name="android/media/MediaActionSound" since="16">
 		<extends name="java/lang/Object"/>
@@ -22775,6 +22822,7 @@
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
 		<method name="getComplexityRange()Landroid/util/Range;"/>
+		<method name="getQualityRange()Landroid/util/Range;" since="28"/>
 		<method name="isBitrateModeSupported(I)Z"/>
 		<field name="BITRATE_MODE_CBR"/>
 		<field name="BITRATE_MODE_CQ"/>
@@ -23126,6 +23174,7 @@
 		<field name="KEY_PRIORITY" since="23"/>
 		<field name="KEY_PROFILE" since="21"/>
 		<field name="KEY_PUSH_BLANK_BUFFERS_ON_STOP" since="19"/>
+		<field name="KEY_QUALITY" since="28"/>
 		<field name="KEY_REPEAT_PREVIOUS_FRAME_AFTER" since="19"/>
 		<field name="KEY_ROTATION" since="23"/>
 		<field name="KEY_SAMPLE_RATE"/>
@@ -23521,6 +23570,171 @@
 		<field name="MEDIA_TRACK_TYPE_METADATA" since="23"/>
 		<field name="MEDIA_TRACK_TYPE_SUBTITLE" since="21"/>
 		<field name="MEDIA_TRACK_TYPE_TIMEDTEXT"/>
+		<field name="MEDIA_TRACK_TYPE_UNKNOWN"/>
+		<field name="MEDIA_TRACK_TYPE_VIDEO"/>
+	</class>
+	<class name="android/media/MediaPlayer2" since="28">
+		<extends name="java/lang/Object"/>
+		<implements name="android/media/AudioRouting"/>
+		<implements name="java/lang/AutoCloseable"/>
+		<method name="&lt;init>()V"/>
+		<method name="addPlaylistItem(ILandroid/media/DataSourceDesc;)V"/>
+		<method name="attachAuxEffect(I)V"/>
+		<method name="clearPendingCommands()V"/>
+		<method name="create()Landroid/media/MediaPlayer2;"/>
+		<method name="deselectTrack(I)V"/>
+		<method name="editPlaylistItem(ILandroid/media/DataSourceDesc;)Landroid/media/DataSourceDesc;"/>
+		<method name="getAudioSessionId()I"/>
+		<method name="getCurrentDataSource()Landroid/media/DataSourceDesc;"/>
+		<method name="getCurrentPlaylistItemIndex()I"/>
+		<method name="getCurrentPosition()I"/>
+		<method name="getDrmInfo()Landroid/media/MediaPlayer2$DrmInfo;"/>
+		<method name="getDrmPropertyString(Ljava/lang/String;)Ljava/lang/String;"/>
+		<method name="getDuration()I"/>
+		<method name="getKeyRequest([B[BLjava/lang/String;ILjava/util/Map;)Landroid/media/MediaDrm$KeyRequest;"/>
+		<method name="getLoopingMode()I"/>
+		<method name="getMetrics()Landroid/os/PersistableBundle;"/>
+		<method name="getPlaybackParams()Landroid/media/PlaybackParams;"/>
+		<method name="getPlaylist()Ljava/util/List;"/>
+		<method name="getSelectedTrack(I)I"/>
+		<method name="getSyncParams()Landroid/media/SyncParams;"/>
+		<method name="getTimestamp()Landroid/media/MediaTimestamp;"/>
+		<method name="getTrackInfo()Ljava/util/List;"/>
+		<method name="getVideoHeight()I"/>
+		<method name="getVideoWidth()I"/>
+		<method name="isPlaying()Z"/>
+		<method name="movePlaylistItem(II)V"/>
+		<method name="pause()V"/>
+		<method name="play()V"/>
+		<method name="prepareAsync()V"/>
+		<method name="prepareDrm(Ljava/util/UUID;)V"/>
+		<method name="provideKeyResponse([B[B)[B"/>
+		<method name="registerDrmEventCallback(Ljava/util/concurrent/Executor;Landroid/media/MediaPlayer2$DrmEventCallback;)V"/>
+		<method name="registerEventCallback(Ljava/util/concurrent/Executor;Landroid/media/MediaPlayer2$EventCallback;)V"/>
+		<method name="releaseDrm()V"/>
+		<method name="removePlaylistItem(I)Landroid/media/DataSourceDesc;"/>
+		<method name="reset()V"/>
+		<method name="restoreKeys([B)V"/>
+		<method name="seekTo(JI)V"/>
+		<method name="selectTrack(I)V"/>
+		<method name="setAudioAttributes(Landroid/media/AudioAttributes;)V"/>
+		<method name="setAudioSessionId(I)V"/>
+		<method name="setAuxEffectSendLevel(F)V"/>
+		<method name="setCurrentPlaylistItem(I)V"/>
+		<method name="setDataSource(Landroid/media/DataSourceDesc;)V"/>
+		<method name="setDrmPropertyString(Ljava/lang/String;Ljava/lang/String;)V"/>
+		<method name="setLoopingMode(I)V"/>
+		<method name="setNextPlaylistItem(I)V"/>
+		<method name="setOnDrmConfigHelper(Landroid/media/MediaPlayer2$OnDrmConfigHelper;)V"/>
+		<method name="setPlaybackParams(Landroid/media/PlaybackParams;)V"/>
+		<method name="setPlaylist(Ljava/util/List;I)V"/>
+		<method name="setSurface(Landroid/view/Surface;)V"/>
+		<method name="setSyncParams(Landroid/media/SyncParams;)V"/>
+		<method name="setVolume(FF)V"/>
+		<method name="unregisterDrmEventCallback(Landroid/media/MediaPlayer2$DrmEventCallback;)V"/>
+		<method name="unregisterEventCallback(Landroid/media/MediaPlayer2$EventCallback;)V"/>
+		<field name="LOOPING_MODE_FULL"/>
+		<field name="LOOPING_MODE_NONE"/>
+		<field name="LOOPING_MODE_SHUFFLE"/>
+		<field name="LOOPING_MODE_SINGLE"/>
+		<field name="MEDIA_ERROR_IO"/>
+		<field name="MEDIA_ERROR_MALFORMED"/>
+		<field name="MEDIA_ERROR_NOT_VALID_FOR_PROGRESSIVE_PLAYBACK"/>
+		<field name="MEDIA_ERROR_TIMED_OUT"/>
+		<field name="MEDIA_ERROR_UNKNOWN"/>
+		<field name="MEDIA_ERROR_UNSUPPORTED"/>
+		<field name="MEDIA_INFO_AUDIO_NOT_PLAYING"/>
+		<field name="MEDIA_INFO_AUDIO_RENDERING_START"/>
+		<field name="MEDIA_INFO_BAD_INTERLEAVING"/>
+		<field name="MEDIA_INFO_BUFFERING_END"/>
+		<field name="MEDIA_INFO_BUFFERING_START"/>
+		<field name="MEDIA_INFO_COMPLETE_CALL_PAUSE"/>
+		<field name="MEDIA_INFO_COMPLETE_CALL_PLAY"/>
+		<field name="MEDIA_INFO_COMPLETE_CALL_SEEK"/>
+		<field name="MEDIA_INFO_METADATA_UPDATE"/>
+		<field name="MEDIA_INFO_NOT_SEEKABLE"/>
+		<field name="MEDIA_INFO_PLAYBACK_COMPLETE"/>
+		<field name="MEDIA_INFO_PLAYLIST_END"/>
+		<field name="MEDIA_INFO_PREPARED"/>
+		<field name="MEDIA_INFO_STARTED_AS_NEXT"/>
+		<field name="MEDIA_INFO_SUBTITLE_TIMED_OUT"/>
+		<field name="MEDIA_INFO_UNKNOWN"/>
+		<field name="MEDIA_INFO_UNSUPPORTED_SUBTITLE"/>
+		<field name="MEDIA_INFO_VIDEO_NOT_PLAYING"/>
+		<field name="MEDIA_INFO_VIDEO_RENDERING_START"/>
+		<field name="MEDIA_INFO_VIDEO_TRACK_LAGGING"/>
+		<field name="PREPARE_DRM_STATUS_PREPARATION_ERROR"/>
+		<field name="PREPARE_DRM_STATUS_PROVISIONING_NETWORK_ERROR"/>
+		<field name="PREPARE_DRM_STATUS_PROVISIONING_SERVER_ERROR"/>
+		<field name="PREPARE_DRM_STATUS_SUCCESS"/>
+		<field name="SEEK_CLOSEST"/>
+		<field name="SEEK_CLOSEST_SYNC"/>
+		<field name="SEEK_NEXT_SYNC"/>
+		<field name="SEEK_PREVIOUS_SYNC"/>
+		<field name="VIDEO_SCALING_MODE_SCALE_TO_FIT"/>
+	</class>
+	<class name="android/media/MediaPlayer2$DrmEventCallback" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="onDrmInfo(Landroid/media/MediaPlayer2;Landroid/media/MediaPlayer2$DrmInfo;)V"/>
+		<method name="onDrmPrepared(Landroid/media/MediaPlayer2;I)V"/>
+	</class>
+	<class name="android/media/MediaPlayer2$DrmInfo" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="getPssh()Ljava/util/Map;"/>
+		<method name="getSupportedSchemes()Ljava/util/List;"/>
+	</class>
+	<class name="android/media/MediaPlayer2$EventCallback" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="onBufferingUpdate(Landroid/media/MediaPlayer2;JI)V"/>
+		<method name="onError(Landroid/media/MediaPlayer2;JII)V"/>
+		<method name="onInfo(Landroid/media/MediaPlayer2;JII)V"/>
+		<method name="onTimedMetaDataAvailable(Landroid/media/MediaPlayer2;JLandroid/media/TimedMetaData;)V"/>
+		<method name="onVideoSizeChanged(Landroid/media/MediaPlayer2;JII)V"/>
+	</class>
+	<class name="android/media/MediaPlayer2$MetricsConstants" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<field name="CODEC_AUDIO"/>
+		<field name="CODEC_VIDEO"/>
+		<field name="DURATION"/>
+		<field name="ERRORS"/>
+		<field name="ERROR_CODE"/>
+		<field name="FRAMES"/>
+		<field name="FRAMES_DROPPED"/>
+		<field name="HEIGHT"/>
+		<field name="MIME_TYPE_AUDIO"/>
+		<field name="MIME_TYPE_VIDEO"/>
+		<field name="PLAYING"/>
+		<field name="WIDTH"/>
+	</class>
+	<class name="android/media/MediaPlayer2$NoDrmSchemeException" since="28">
+		<extends name="android/media/MediaDrmException"/>
+		<method name="&lt;init>(Ljava/lang/String;)V"/>
+	</class>
+	<class name="android/media/MediaPlayer2$OnDrmConfigHelper" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="onDrmConfig(Landroid/media/MediaPlayer2;)V"/>
+	</class>
+	<class name="android/media/MediaPlayer2$ProvisioningNetworkErrorException" since="28">
+		<extends name="android/media/MediaDrmException"/>
+		<method name="&lt;init>(Ljava/lang/String;)V"/>
+	</class>
+	<class name="android/media/MediaPlayer2$ProvisioningServerErrorException" since="28">
+		<extends name="android/media/MediaDrmException"/>
+		<method name="&lt;init>(Ljava/lang/String;)V"/>
+	</class>
+	<class name="android/media/MediaPlayer2$TrackInfo" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="getFormat()Landroid/media/MediaFormat;"/>
+		<method name="getLanguage()Ljava/lang/String;"/>
+		<method name="getTrackType()I"/>
+		<field name="MEDIA_TRACK_TYPE_AUDIO"/>
+		<field name="MEDIA_TRACK_TYPE_METADATA"/>
+		<field name="MEDIA_TRACK_TYPE_SUBTITLE"/>
 		<field name="MEDIA_TRACK_TYPE_UNKNOWN"/>
 		<field name="MEDIA_TRACK_TYPE_VIDEO"/>
 	</class>
@@ -27103,15 +27317,15 @@
 		<field name="providerFriendlyName" since="23"/>
 		<field name="roamingConsortiumIds" since="23"/>
 		<field name="status"/>
-		<field name="wepKeys"/>
-		<field name="wepTxKeyIndex"/>
+		<field name="wepKeys" deprecated="28"/>
+		<field name="wepTxKeyIndex" deprecated="28"/>
 	</class>
 	<class name="android/net/wifi/WifiConfiguration$AuthAlgorithm" since="1">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
 		<field name="LEAP"/>
 		<field name="OPEN"/>
-		<field name="SHARED"/>
+		<field name="SHARED" deprecated="28"/>
 		<field name="strings"/>
 		<field name="varName"/>
 	</class>
@@ -27120,8 +27334,8 @@
 		<method name="&lt;init>()V"/>
 		<field name="CCMP"/>
 		<field name="TKIP"/>
-		<field name="WEP104"/>
-		<field name="WEP40"/>
+		<field name="WEP104" deprecated="28"/>
+		<field name="WEP40" deprecated="28"/>
 		<field name="strings"/>
 		<field name="varName"/>
 	</class>
@@ -27131,7 +27345,7 @@
 		<field name="IEEE8021X"/>
 		<field name="NONE"/>
 		<field name="WPA_EAP"/>
-		<field name="WPA_PSK"/>
+		<field name="WPA_PSK" deprecated="28"/>
 		<field name="strings"/>
 		<field name="varName"/>
 	</class>
@@ -27140,7 +27354,7 @@
 		<method name="&lt;init>()V"/>
 		<field name="CCMP"/>
 		<field name="NONE"/>
-		<field name="TKIP"/>
+		<field name="TKIP" deprecated="28"/>
 		<field name="strings"/>
 		<field name="varName"/>
 	</class>
@@ -27148,7 +27362,7 @@
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
 		<field name="RSN"/>
-		<field name="WPA"/>
+		<field name="WPA" deprecated="28"/>
 		<field name="strings"/>
 		<field name="varName"/>
 	</class>
@@ -40705,6 +40919,7 @@
 		<method name="onCallEvent(Ljava/lang/String;Landroid/os/Bundle;)V" since="25"/>
 		<method name="onDisconnect()V"/>
 		<method name="onExtrasChanged(Landroid/os/Bundle;)V" since="25"/>
+		<method name="onHandoverComplete()V" since="28"/>
 		<method name="onHold()V"/>
 		<method name="onPlayDtmfTone(C)V"/>
 		<method name="onPostDialContinue(Z)V"/>
@@ -41195,6 +41410,7 @@
 		<field name="ACTION_INCOMING_CALL" since="23" deprecated="26"/>
 		<field name="ACTION_PHONE_ACCOUNT_REGISTERED" since="26"/>
 		<field name="ACTION_PHONE_ACCOUNT_UNREGISTERED" since="26"/>
+		<field name="ACTION_SHOW_ASSISTED_DIALING_SETTINGS" since="28"/>
 		<field name="ACTION_SHOW_CALL_ACCESSIBILITY_SETTINGS" since="23"/>
 		<field name="ACTION_SHOW_CALL_SETTINGS"/>
 		<field name="ACTION_SHOW_MISSED_CALLS_NOTIFICATION" since="24"/>
@@ -41284,6 +41500,7 @@
 		<field name="EUTRAN"/>
 		<field name="GERAN"/>
 		<field name="IWLAN"/>
+		<field name="UNKNOWN"/>
 		<field name="UTRAN"/>
 	</class>
 	<class name="android/telephony/AccessNetworkConstants$EutranBand" since="28">
@@ -41389,6 +41606,8 @@
 		<method name="notifyConfigChangedForSubId(I)V"/>
 		<field name="ACTION_CARRIER_CONFIG_CHANGED"/>
 		<field name="DATA_CYCLE_THRESHOLD_DISABLED" since="26"/>
+		<field name="EXTRA_SLOT_INDEX" since="28"/>
+		<field name="EXTRA_SUBSCRIPTION_INDEX" since="28"/>
 		<field name="KEY_ADDITIONAL_CALL_SETTING_BOOL"/>
 		<field name="KEY_ALLOW_ADDING_APNS_BOOL" since="24"/>
 		<field name="KEY_ALLOW_ADD_CALL_DURING_VIDEO_CALL_BOOL" since="25"/>
@@ -45411,42 +45630,42 @@
 		<method name="nextMonth()V"/>
 		<method name="previousMonth()V"/>
 	</class>
-	<class name="android/util/MutableBoolean" since="21">
+	<class name="android/util/MutableBoolean" since="21" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(Z)V"/>
 		<field name="value"/>
 	</class>
-	<class name="android/util/MutableByte" since="21">
+	<class name="android/util/MutableByte" since="21" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(B)V"/>
 		<field name="value"/>
 	</class>
-	<class name="android/util/MutableChar" since="21">
+	<class name="android/util/MutableChar" since="21" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(C)V"/>
 		<field name="value"/>
 	</class>
-	<class name="android/util/MutableDouble" since="21">
+	<class name="android/util/MutableDouble" since="21" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(D)V"/>
 		<field name="value"/>
 	</class>
-	<class name="android/util/MutableFloat" since="21">
+	<class name="android/util/MutableFloat" since="21" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(F)V"/>
 		<field name="value"/>
 	</class>
-	<class name="android/util/MutableInt" since="21">
+	<class name="android/util/MutableInt" since="21" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(I)V"/>
 		<field name="value"/>
 	</class>
-	<class name="android/util/MutableLong" since="21">
+	<class name="android/util/MutableLong" since="21" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(J)V"/>
 		<field name="value"/>
 	</class>
-	<class name="android/util/MutableShort" since="21">
+	<class name="android/util/MutableShort" since="21" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(S)V"/>
 		<field name="value"/>
@@ -49280,6 +49499,7 @@
 		<method name="getText()Ljava/lang/CharSequence;"/>
 		<method name="getTextSelectionEnd()I" since="18"/>
 		<method name="getTextSelectionStart()I" since="18"/>
+		<method name="getTooltipText()Ljava/lang/CharSequence;" since="28"/>
 		<method name="getTraversalAfter()Landroid/view/accessibility/AccessibilityNodeInfo;" since="22"/>
 		<method name="getTraversalBefore()Landroid/view/accessibility/AccessibilityNodeInfo;" since="22"/>
 		<method name="getViewIdResourceName()Ljava/lang/String;" since="18"/>
@@ -49367,6 +49587,7 @@
 		<method name="setSource(Landroid/view/View;I)V" since="16"/>
 		<method name="setText(Ljava/lang/CharSequence;)V"/>
 		<method name="setTextSelection(II)V" since="18"/>
+		<method name="setTooltipText(Ljava/lang/CharSequence;)V" since="28"/>
 		<method name="setTraversalAfter(Landroid/view/View;)V" since="22"/>
 		<method name="setTraversalAfter(Landroid/view/View;I)V" since="22"/>
 		<method name="setTraversalBefore(Landroid/view/View;)V" since="22"/>
@@ -49435,6 +49656,7 @@
 		<field name="ACTION_DISMISS"/>
 		<field name="ACTION_EXPAND"/>
 		<field name="ACTION_FOCUS"/>
+		<field name="ACTION_HIDE_TOOLTIP" since="28"/>
 		<field name="ACTION_LONG_CLICK"/>
 		<field name="ACTION_MOVE_WINDOW" since="26"/>
 		<field name="ACTION_NEXT_AT_MOVEMENT_GRANULARITY"/>
@@ -49454,6 +49676,7 @@
 		<field name="ACTION_SET_SELECTION"/>
 		<field name="ACTION_SET_TEXT"/>
 		<field name="ACTION_SHOW_ON_SCREEN" since="23"/>
+		<field name="ACTION_SHOW_TOOLTIP" since="28"/>
 	</class>
 	<class name="android/view/accessibility/AccessibilityNodeInfo$CollectionInfo" since="19">
 		<extends name="java/lang/Object"/>
@@ -50150,6 +50373,7 @@
 		<method name="performEditorAction(I)Z"/>
 		<method name="performPrivateCommand(Ljava/lang/String;Landroid/os/Bundle;)Z"/>
 		<method name="reportFullscreenMode(Z)Z"/>
+		<method name="reportLanguageHint(Landroid/os/LocaleList;)V" since="28"/>
 		<method name="requestCursorUpdates(I)Z" since="21"/>
 		<method name="sendKeyEvent(Landroid/view/KeyEvent;)Z"/>
 		<method name="setComposingRegion(II)Z" since="9"/>

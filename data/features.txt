@@ -6,6 +6,7 @@ android.hardware.bluetooth_le
 android.hardware.broadcastradio
 android.hardware.camera
 android.hardware.camera.any
+android.hardware.camera.ar
 android.hardware.camera.autofocus
 android.hardware.camera.capability.manual_post_processing
 android.hardware.camera.capability.manual_sensor
