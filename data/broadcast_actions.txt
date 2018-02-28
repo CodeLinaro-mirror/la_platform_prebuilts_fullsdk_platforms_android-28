@@ -181,6 +181,7 @@ android.net.wifi.rtt.action.WIFI_RTT_STATE_CHANGED
 android.net.wifi.supplicant.CONNECTION_CHANGE
 android.net.wifi.supplicant.STATE_CHANGE
 android.nfc.action.ADAPTER_STATE_CHANGED
+android.nfc.action.TRANSACTION_DETECTED
 android.os.action.DEVICE_IDLE_MODE_CHANGED
 android.os.action.POWER_SAVE_MODE_CHANGED
 android.provider.Telephony.SECRET_CODE

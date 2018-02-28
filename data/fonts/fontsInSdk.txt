@@ -28,6 +28,7 @@ NotoSansBuginese-Regular.ttf
 NotoSansBuhid-Regular.ttf
 NotoSansCanadianAboriginal-Regular.ttf
 NotoSansCarian-Regular.ttf
+NotoSansChakma-Regular.ttf
 NotoSansCham-Bold.ttf
 NotoSansCham-Regular.ttf
 NotoSansCherokee-Regular.ttf
@@ -104,6 +105,7 @@ NotoSansOriya-Bold.ttf
 NotoSansOriya-Regular.ttf
 NotoSansOriyaUI-Bold.ttf
 NotoSansOriyaUI-Regular.ttf
+NotoSansOsage-Regular.ttf
 NotoSansOsmanya-Regular.ttf
 NotoSansPhagsPa-Regular.ttf
 NotoSansPhoenician-Regular.ttf

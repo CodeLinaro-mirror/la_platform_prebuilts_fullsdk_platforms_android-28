@@ -111,6 +111,7 @@
 		<field name="MOUNT_FORMAT_FILESYSTEMS" since="3"/>
 		<field name="MOUNT_UNMOUNT_FILESYSTEMS"/>
 		<field name="NFC" since="9"/>
+		<field name="NFC_TRANSACTION_EVENT" since="28"/>
 		<field name="PACKAGE_USAGE_STATS" since="23"/>
 		<field name="PERSISTENT_ACTIVITY" deprecated="16"/>
 		<field name="PROCESS_OUTGOING_CALLS"/>
@@ -962,6 +963,7 @@
 		<field name="maxLength"/>
 		<field name="maxLevel"/>
 		<field name="maxLines"/>
+		<field name="maxLongVersionCode" since="28"/>
 		<field name="maxRecents" since="21"/>
 		<field name="maxRows"/>
 		<field name="maxSdkVersion" since="4"/>
@@ -1029,7 +1031,9 @@
 		<field name="orderingFromXml"/>
 		<field name="orientation"/>
 		<field name="outAnimation"/>
+		<field name="outlineAmbientShadowColor" since="28"/>
 		<field name="outlineProvider" since="21"/>
+		<field name="outlineSpotShadowColor" since="28"/>
 		<field name="overScrollFooter" since="9"/>
 		<field name="overScrollHeader" since="9"/>
 		<field name="overScrollMode" since="9"/>
@@ -1525,6 +1529,7 @@
 		<field name="unfocusedMonthDateColor" since="11" deprecated="23"/>
 		<field name="unselectedAlpha"/>
 		<field name="updatePeriodMillis" since="3"/>
+		<field name="urlBarResourceId" since="28"/>
 		<field name="use32bitAbi" since="24"/>
 		<field name="useDefaultMargins" since="14"/>
 		<field name="useIntrinsicSizeAsMinimum" since="11"/>
@@ -1963,6 +1968,7 @@
 		<field name="decelerate_cubic"/>
 		<field name="decelerate_quad"/>
 		<field name="decelerate_quint"/>
+		<field name="fast_out_extra_slow_in" since="28"/>
 		<field name="fast_out_linear_in" since="21"/>
 		<field name="fast_out_slow_in" since="21"/>
 		<field name="linear"/>
@@ -5205,6 +5211,7 @@
 		<field name="EXTRA_PROGRESS" since="19"/>
 		<field name="EXTRA_PROGRESS_INDETERMINATE" since="19"/>
 		<field name="EXTRA_PROGRESS_MAX" since="19"/>
+		<field name="EXTRA_REMOTE_INPUT_DRAFT" since="28"/>
 		<field name="EXTRA_REMOTE_INPUT_HISTORY" since="24"/>
 		<field name="EXTRA_SELF_DISPLAY_NAME" since="24" deprecated="28"/>
 		<field name="EXTRA_SHOW_CHRONOMETER" since="19"/>
@@ -5682,7 +5689,8 @@
 		<field name="ACTION_NOTIFICATION_POLICY_ACCESS_GRANTED_CHANGED" since="23"/>
 		<field name="ACTION_NOTIFICATION_POLICY_CHANGED" since="23"/>
 		<field name="EXTRA_BLOCKED_STATE" since="28"/>
-		<field name="EXTRA_BLOCK_STATE_CHANGED_ID" since="28"/>
+		<field name="EXTRA_NOTIFICATION_CHANNEL_GROUP_ID" since="28"/>
+		<field name="EXTRA_NOTIFICATION_CHANNEL_ID" since="28"/>
 		<field name="IMPORTANCE_DEFAULT" since="24"/>
 		<field name="IMPORTANCE_HIGH" since="24"/>
 		<field name="IMPORTANCE_LOW" since="24"/>
@@ -6359,7 +6367,7 @@
 		<method name="addPersistentPreferredActivity(Landroid/content/ComponentName;Landroid/content/IntentFilter;Landroid/content/ComponentName;)V" since="21"/>
 		<method name="addUserRestriction(Landroid/content/ComponentName;Ljava/lang/String;)V" since="21"/>
 		<method name="bindDeviceAdminServiceAsUser(Landroid/content/ComponentName;Landroid/content/Intent;Landroid/content/ServiceConnection;ILandroid/os/UserHandle;)Z" since="26"/>
-		<method name="clearApplicationUserData(Landroid/content/ComponentName;Ljava/lang/String;Ljava/util/concurrent/Executor;Landroid/app/admin/DevicePolicyManager$OnClearApplicationUserDataListener;)Z" since="28"/>
+		<method name="clearApplicationUserData(Landroid/content/ComponentName;Ljava/lang/String;Ljava/util/concurrent/Executor;Landroid/app/admin/DevicePolicyManager$OnClearApplicationUserDataListener;)V" since="28"/>
 		<method name="clearCrossProfileIntentFilters(Landroid/content/ComponentName;)V" since="21"/>
 		<method name="clearDeviceOwnerApp(Ljava/lang/String;)V" since="21" deprecated="26"/>
 		<method name="clearPackagePersistentPreferredActivities(Landroid/content/ComponentName;Ljava/lang/String;)V" since="21"/>
@@ -6459,7 +6467,6 @@
 		<method name="isNetworkLoggingEnabled(Landroid/content/ComponentName;)Z" since="26"/>
 		<method name="isOverrideApnEnabled(Landroid/content/ComponentName;)Z" since="28"/>
 		<method name="isPackageSuspended(Landroid/content/ComponentName;Ljava/lang/String;)Z" since="24"/>
-		<method name="isPrintingEnabled()Z" since="28"/>
 		<method name="isProfileOwnerApp(Ljava/lang/String;)Z" since="21"/>
 		<method name="isProvisioningAllowed(Ljava/lang/String;)Z" since="24"/>
 		<method name="isResetPasswordTokenActive(Landroid/content/ComponentName;)Z" since="26"/>
@@ -6468,7 +6475,7 @@
 		<method name="isUsingUnifiedPassword(Landroid/content/ComponentName;)Z" since="28"/>
 		<method name="lockNow()V"/>
 		<method name="lockNow(I)V" since="26"/>
-		<method name="logoutUser(Landroid/content/ComponentName;)Z" since="28"/>
+		<method name="logoutUser(Landroid/content/ComponentName;)I" since="28"/>
 		<method name="reboot(Landroid/content/ComponentName;)V" since="24"/>
 		<method name="removeActiveAdmin(Landroid/content/ComponentName;)V"/>
 		<method name="removeCrossProfileWidgetProvider(Landroid/content/ComponentName;Ljava/lang/String;)Z" since="21"/>
@@ -6532,7 +6539,6 @@
 		<method name="setPermittedAccessibilityServices(Landroid/content/ComponentName;Ljava/util/List;)Z" since="21"/>
 		<method name="setPermittedCrossProfileNotificationListeners(Landroid/content/ComponentName;Ljava/util/List;)Z" since="26"/>
 		<method name="setPermittedInputMethods(Landroid/content/ComponentName;Ljava/util/List;)Z" since="21"/>
-		<method name="setPrintingEnabled(Landroid/content/ComponentName;Z)V" since="28"/>
 		<method name="setProfileEnabled(Landroid/content/ComponentName;)V" since="21"/>
 		<method name="setProfileName(Landroid/content/ComponentName;Ljava/lang/String;)V" since="21"/>
 		<method name="setRecommendedGlobalProxy(Landroid/content/ComponentName;Landroid/net/ProxyInfo;)V" since="21"/>
@@ -6553,8 +6559,8 @@
 		<method name="setTrustAgentConfiguration(Landroid/content/ComponentName;Landroid/content/ComponentName;Landroid/os/PersistableBundle;)V" since="23"/>
 		<method name="setUninstallBlocked(Landroid/content/ComponentName;Ljava/lang/String;Z)V" since="21"/>
 		<method name="setUserIcon(Landroid/content/ComponentName;Landroid/graphics/Bitmap;)V" since="23"/>
-		<method name="startUserInBackground(Landroid/content/ComponentName;Landroid/os/UserHandle;)Z" since="28"/>
-		<method name="stopUser(Landroid/content/ComponentName;Landroid/os/UserHandle;)Z" since="28"/>
+		<method name="startUserInBackground(Landroid/content/ComponentName;Landroid/os/UserHandle;)I" since="28"/>
+		<method name="stopUser(Landroid/content/ComponentName;Landroid/os/UserHandle;)I" since="28"/>
 		<method name="switchUser(Landroid/content/ComponentName;Landroid/os/UserHandle;)Z" since="21"/>
 		<method name="transferOwnership(Landroid/content/ComponentName;Landroid/content/ComponentName;Landroid/os/PersistableBundle;)V" since="28"/>
 		<method name="uninstallAllUserCaCerts(Landroid/content/ComponentName;)V" since="21"/>
@@ -6668,6 +6674,11 @@
 		<field name="RESET_PASSWORD_DO_NOT_ASK_CREDENTIALS_ON_BOOT" since="23"/>
 		<field name="RESET_PASSWORD_REQUIRE_ENTRY"/>
 		<field name="SKIP_SETUP_WIZARD" since="24"/>
+		<field name="USER_OPERATION_ERROR_CURRENT_USER" since="28"/>
+		<field name="USER_OPERATION_ERROR_MANAGED_PROFILE" since="28"/>
+		<field name="USER_OPERATION_ERROR_MAX_RUNNING_USERS" since="28"/>
+		<field name="USER_OPERATION_ERROR_UNKNOWN" since="28"/>
+		<field name="USER_OPERATION_SUCCESS" since="28"/>
 		<field name="WIPE_EXTERNAL_STORAGE" since="9"/>
 		<field name="WIPE_RESET_PROTECTION_DATA" since="22"/>
 	</class>
@@ -6695,14 +6706,39 @@
 	<class name="android/app/admin/SecurityLog" since="24">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
+		<field name="LEVEL_ERROR" since="28"/>
+		<field name="LEVEL_INFO" since="28"/>
+		<field name="LEVEL_WARNING" since="28"/>
 		<field name="TAG_ADB_SHELL_CMD"/>
 		<field name="TAG_ADB_SHELL_INTERACTIVE"/>
 		<field name="TAG_APP_PROCESS_START"/>
+		<field name="TAG_CERT_AUTHORITY_INSTALLED" since="28"/>
+		<field name="TAG_CERT_AUTHORITY_REMOVED" since="28"/>
+		<field name="TAG_KEYGUARD_DISABLED_FEATURES_SET" since="28"/>
 		<field name="TAG_KEYGUARD_DISMISSED"/>
 		<field name="TAG_KEYGUARD_DISMISS_AUTH_ATTEMPT"/>
 		<field name="TAG_KEYGUARD_SECURED"/>
+		<field name="TAG_KEY_DESTRUCTION" since="28"/>
+		<field name="TAG_KEY_GENERATED" since="28"/>
+		<field name="TAG_KEY_IMPORT" since="28"/>
+		<field name="TAG_LOGGING_STARTED" since="28"/>
+		<field name="TAG_LOGGING_STOPPED" since="28"/>
+		<field name="TAG_LOG_BUFFER_SIZE_CRITICAL" since="28"/>
+		<field name="TAG_MAX_PASSWORD_ATTEMPTS_SET" since="28"/>
+		<field name="TAG_MAX_SCREEN_LOCK_TIMEOUT_SET" since="28"/>
+		<field name="TAG_MEDIA_MOUNT" since="28"/>
+		<field name="TAG_MEDIA_UNMOUNT" since="28"/>
+		<field name="TAG_OS_SHUTDOWN" since="28"/>
+		<field name="TAG_OS_STARTUP" since="28"/>
+		<field name="TAG_PASSWORD_COMPLEXITY_SET" since="28"/>
+		<field name="TAG_PASSWORD_EXPIRATION_SET" since="28"/>
+		<field name="TAG_PASSWORD_HISTORY_LENGTH_SET" since="28"/>
+		<field name="TAG_REMOTE_LOCK" since="28"/>
 		<field name="TAG_SYNC_RECV_FILE"/>
 		<field name="TAG_SYNC_SEND_FILE"/>
+		<field name="TAG_USER_RESTRICTION_ADDED" since="28"/>
+		<field name="TAG_USER_RESTRICTION_REMOVED" since="28"/>
+		<field name="TAG_WIPE_FAILURE" since="28"/>
 	</class>
 	<class name="android/app/admin/SecurityLog$SecurityEvent" since="24">
 		<extends name="java/lang/Object"/>
@@ -6710,6 +6746,7 @@
 		<method name="&lt;init>()V"/>
 		<method name="getData()Ljava/lang/Object;"/>
 		<method name="getId()J" since="28"/>
+		<method name="getLogLevel()I" since="28"/>
 		<method name="getTag()I"/>
 		<method name="getTimeNanos()J"/>
 		<field name="CREATOR"/>
@@ -6732,13 +6769,27 @@
 		<method name="createAutomaticInstallPolicy()Landroid/app/admin/SystemUpdatePolicy;"/>
 		<method name="createPostponeInstallPolicy()Landroid/app/admin/SystemUpdatePolicy;"/>
 		<method name="createWindowedInstallPolicy(II)Landroid/app/admin/SystemUpdatePolicy;"/>
+		<method name="getFreezePeriods()Ljava/util/List;" since="28"/>
 		<method name="getInstallWindowEnd()I"/>
 		<method name="getInstallWindowStart()I"/>
 		<method name="getPolicyType()I"/>
+		<method name="setFreezePeriods(Ljava/util/List;)Landroid/app/admin/SystemUpdatePolicy;" since="28"/>
 		<field name="CREATOR"/>
 		<field name="TYPE_INSTALL_AUTOMATIC"/>
 		<field name="TYPE_INSTALL_WINDOWED"/>
 		<field name="TYPE_POSTPONE"/>
+	</class>
+	<class name="android/app/admin/SystemUpdatePolicy$ValidationFailedException" since="28">
+		<extends name="java/lang/IllegalArgumentException"/>
+		<implements name="android/os/Parcelable"/>
+		<method name="&lt;init>()V"/>
+		<method name="getErrorCode()I"/>
+		<field name="CREATOR"/>
+		<field name="ERROR_COMBINED_FREEZE_PERIOD_TOO_CLOSE"/>
+		<field name="ERROR_COMBINED_FREEZE_PERIOD_TOO_LONG"/>
+		<field name="ERROR_DUPLICATE_OR_OVERLAP"/>
+		<field name="ERROR_NEW_FREEZE_PERIOD_TOO_CLOSE"/>
+		<field name="ERROR_NEW_FREEZE_PERIOD_TOO_LONG"/>
 	</class>
 	<class name="android/app/assist/AssistContent" since="23">
 		<extends name="java/lang/Object"/>
@@ -6858,6 +6909,8 @@
 		<method name="onRestore(Landroid/app/backup/BackupDataInput;JLandroid/os/ParcelFileDescriptor;)V" since="28"/>
 		<method name="onRestoreFile(Landroid/os/ParcelFileDescriptor;JLjava/io/File;IJJ)V" since="14"/>
 		<method name="onRestoreFinished()V" since="21"/>
+		<field name="FLAG_CLIENT_SIDE_ENCRYPTION_ENABLED" since="28"/>
+		<field name="FLAG_DEVICE_TO_DEVICE_TRANSFER" since="28"/>
 		<field name="TYPE_DIRECTORY" since="14"/>
 		<field name="TYPE_FILE" since="14"/>
 	</class>
@@ -6885,6 +6938,7 @@
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
 		<method name="getQuota()J" since="26"/>
+		<method name="getTransportFlags()I" since="28"/>
 		<method name="writeEntityData([BI)I"/>
 		<method name="writeEntityHeader(Ljava/lang/String;I)I"/>
 	</class>
@@ -6899,7 +6953,7 @@
 		<method name="&lt;init>(Landroid/content/Context;)V"/>
 		<method name="dataChanged()V"/>
 		<method name="dataChanged(Ljava/lang/String;)V"/>
-		<method name="requestRestore(Landroid/app/backup/RestoreObserver;)I"/>
+		<method name="requestRestore(Landroid/app/backup/RestoreObserver;)I" deprecated="28"/>
 	</class>
 	<class name="android/app/backup/FileBackupHelper" since="8">
 		<extends name="android/app/backup/FileBackupHelperBase"/>
@@ -6915,6 +6969,7 @@
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
 		<method name="getQuota()J" since="26"/>
+		<method name="getTransportFlags()I" since="28"/>
 	</class>
 	<class name="android/app/backup/RestoreObserver" since="8">
 		<extends name="java/lang/Object"/>
@@ -7072,6 +7127,8 @@
 		<method name="getSpec()Landroid/app/slice/SliceSpec;"/>
 		<method name="getUri()Landroid/net/Uri;"/>
 		<field name="CREATOR"/>
+		<field name="EXTRA_RANGE_VALUE"/>
+		<field name="EXTRA_SLIDER_VALUE" deprecated="28"/>
 		<field name="EXTRA_TOGGLE_STATE"/>
 		<field name="HINT_ACTIONS"/>
 		<field name="HINT_CALLER_NEEDED"/>
@@ -7079,7 +7136,6 @@
 		<field name="HINT_LARGE"/>
 		<field name="HINT_LIST"/>
 		<field name="HINT_LIST_ITEM"/>
-		<field name="HINT_MAX"/>
 		<field name="HINT_NO_TINT"/>
 		<field name="HINT_PARTIAL"/>
 		<field name="HINT_SEE_MORE"/>
@@ -7089,11 +7145,14 @@
 		<field name="HINT_TITLE"/>
 		<field name="SUBTYPE_COLOR"/>
 		<field name="SUBTYPE_CONTENT_DESCRIPTION"/>
+		<field name="SUBTYPE_MAX"/>
 		<field name="SUBTYPE_MESSAGE"/>
 		<field name="SUBTYPE_PRIORITY"/>
-		<field name="SUBTYPE_SLIDER"/>
+		<field name="SUBTYPE_RANGE"/>
+		<field name="SUBTYPE_SLIDER" deprecated="28"/>
 		<field name="SUBTYPE_SOURCE"/>
 		<field name="SUBTYPE_TOGGLE"/>
+		<field name="SUBTYPE_VALUE"/>
 	</class>
 	<class name="android/app/slice/Slice$Builder" since="28">
 		<extends name="java/lang/Object"/>
@@ -7153,6 +7212,7 @@
 		<method name="bindSlice(Landroid/net/Uri;Ljava/util/List;)Landroid/app/slice/Slice;"/>
 		<method name="getPinnedSpecs(Landroid/net/Uri;)Ljava/util/List;"/>
 		<method name="getSliceDescendants(Landroid/net/Uri;)Ljava/util/Collection;"/>
+		<method name="mapIntentToUri(Landroid/content/Intent;)Landroid/net/Uri;"/>
 		<method name="pinSlice(Landroid/net/Uri;Ljava/util/List;)V"/>
 		<method name="registerSliceCallback(Landroid/net/Uri;Landroid/app/slice/SliceManager$SliceCallback;Ljava/util/List;)V" deprecated="28"/>
 		<method name="registerSliceCallback(Landroid/net/Uri;Landroid/app/slice/SliceManager$SliceCallback;Ljava/util/List;Ljava/util/concurrent/Executor;)V" deprecated="28"/>
@@ -8688,6 +8748,7 @@
 		<method name="onSecurityException(Landroid/accounts/Account;Landroid/os/Bundle;Ljava/lang/String;Landroid/content/SyncResult;)V" since="23"/>
 		<method name="onSyncCanceled()V" since="8"/>
 		<method name="onSyncCanceled(Ljava/lang/Thread;)V" since="11"/>
+		<method name="onUnsyncableAccount()Z" since="28"/>
 		<field name="LOG_SYNC_DETAILS" deprecated="16"/>
 	</class>
 	<class name="android/content/ActivityNotFoundException" since="1">
@@ -9820,6 +9881,7 @@
 		<field name="FLAG_ACTIVITY_FORWARD_RESULT"/>
 		<field name="FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY"/>
 		<field name="FLAG_ACTIVITY_LAUNCH_ADJACENT" since="24"/>
+		<field name="FLAG_ACTIVITY_MATCH_EXTERNAL" since="28"/>
 		<field name="FLAG_ACTIVITY_MULTIPLE_TASK"/>
 		<field name="FLAG_ACTIVITY_NEW_DOCUMENT" since="21"/>
 		<field name="FLAG_ACTIVITY_NEW_TASK"/>
@@ -11028,6 +11090,7 @@
 		<field name="FEATURE_SENSOR_STEP_DETECTOR" since="19"/>
 		<field name="FEATURE_SIP" since="9"/>
 		<field name="FEATURE_SIP_VOIP" since="9"/>
+		<field name="FEATURE_STRONGBOX_KEYSTORE" since="28"/>
 		<field name="FEATURE_TELEPHONY" since="7"/>
 		<field name="FEATURE_TELEPHONY_CDMA" since="7"/>
 		<field name="FEATURE_TELEPHONY_GSM" since="7"/>
@@ -12749,6 +12812,8 @@
 		<method name="createBitmap(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;"/>
 		<method name="createBitmap(Landroid/graphics/Bitmap;IIII)Landroid/graphics/Bitmap;"/>
 		<method name="createBitmap(Landroid/graphics/Bitmap;IIIILandroid/graphics/Matrix;Z)Landroid/graphics/Bitmap;"/>
+		<method name="createBitmap(Landroid/graphics/Picture;)Landroid/graphics/Bitmap;" since="28"/>
+		<method name="createBitmap(Landroid/graphics/Picture;IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;" since="28"/>
 		<method name="createBitmap(Landroid/util/DisplayMetrics;IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;" since="17"/>
 		<method name="createBitmap(Landroid/util/DisplayMetrics;IILandroid/graphics/Bitmap$Config;Z)Landroid/graphics/Bitmap;" since="26"/>
 		<method name="createBitmap(Landroid/util/DisplayMetrics;IILandroid/graphics/Bitmap$Config;ZLandroid/graphics/ColorSpace;)Landroid/graphics/Bitmap;" since="26"/>
@@ -13331,6 +13396,7 @@
 		<method name="&lt;init>()V"/>
 		<method name="getMimeType()Ljava/lang/String;"/>
 		<method name="getSize()Landroid/util/Size;"/>
+		<method name="isAnimated()Z"/>
 	</class>
 	<class name="android/graphics/ImageDecoder$IncompleteException" since="28">
 		<extends name="java/io/IOException"/>
@@ -13827,6 +13893,7 @@
 		<method name="endRecording()V"/>
 		<method name="getHeight()I"/>
 		<method name="getWidth()I"/>
+		<method name="requiresHardwareAcceleration()Z" since="28"/>
 		<method name="writeToStream(Ljava/io/OutputStream;)V" deprecated="18"/>
 	</class>
 	<class name="android/graphics/PixelFormat" since="1">
@@ -14204,6 +14271,13 @@
 		<method name="onAnimationEnd(Landroid/graphics/drawable/Drawable;)V"/>
 		<method name="onAnimationStart(Landroid/graphics/drawable/Drawable;)V"/>
 	</class>
+	<class name="android/graphics/drawable/AnimatedImageDrawable" since="28">
+		<extends name="android/graphics/drawable/Drawable"/>
+		<implements name="android/graphics/drawable/Animatable2"/>
+		<method name="&lt;init>()V"/>
+		<method name="setLoopCount(I)V"/>
+		<field name="LOOP_INFINITE"/>
+	</class>
 	<class name="android/graphics/drawable/AnimatedStateListDrawable" since="21">
 		<extends name="android/graphics/drawable/StateListDrawable"/>
 		<method name="&lt;init>()V"/>
@@ -14285,7 +14359,7 @@
 		<method name="copyBounds(Landroid/graphics/Rect;)V"/>
 		<method name="createFromPath(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;"/>
 		<method name="createFromResourceStream(Landroid/content/res/Resources;Landroid/util/TypedValue;Ljava/io/InputStream;Ljava/lang/String;)Landroid/graphics/drawable/Drawable;" since="4"/>
-		<method name="createFromResourceStream(Landroid/content/res/Resources;Landroid/util/TypedValue;Ljava/io/InputStream;Ljava/lang/String;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/drawable/Drawable;" since="5"/>
+		<method name="createFromResourceStream(Landroid/content/res/Resources;Landroid/util/TypedValue;Ljava/io/InputStream;Ljava/lang/String;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/drawable/Drawable;" since="5" deprecated="28"/>
 		<method name="createFromStream(Ljava/io/InputStream;Ljava/lang/String;)Landroid/graphics/drawable/Drawable;"/>
 		<method name="createFromXml(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;)Landroid/graphics/drawable/Drawable;"/>
 		<method name="createFromXml(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;" since="21"/>
@@ -15940,6 +16014,7 @@
 		<extends name="android/hardware/camera2/CaptureResult"/>
 		<method name="&lt;init>()V"/>
 		<method name="getPartialResults()Ljava/util/List;"/>
+		<method name="getPhysicalCameraResults()Ljava/util/Map;" since="28"/>
 	</class>
 	<class name="android/hardware/camera2/params/BlackLevelPattern" since="21">
 		<extends name="java/lang/Object"/>
@@ -16128,8 +16203,38 @@
 	<class name="android/hardware/fingerprint/FingerprintDialog" since="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
-		<method name="authenticate(Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Landroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;)V"/>
-		<method name="authenticate(Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Landroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;)V"/>
+		<method name="authenticate(Landroid/hardware/fingerprint/FingerprintDialog$CryptoObject;Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Landroid/hardware/fingerprint/FingerprintDialog$AuthenticationCallback;)V"/>
+		<method name="authenticate(Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Landroid/hardware/fingerprint/FingerprintDialog$AuthenticationCallback;)V"/>
+		<field name="FINGERPRINT_ACQUIRED_GOOD"/>
+		<field name="FINGERPRINT_ACQUIRED_IMAGER_DIRTY"/>
+		<field name="FINGERPRINT_ACQUIRED_INSUFFICIENT"/>
+		<field name="FINGERPRINT_ACQUIRED_PARTIAL"/>
+		<field name="FINGERPRINT_ACQUIRED_TOO_FAST"/>
+		<field name="FINGERPRINT_ACQUIRED_TOO_SLOW"/>
+		<field name="FINGERPRINT_ERROR_CANCELED"/>
+		<field name="FINGERPRINT_ERROR_HW_NOT_PRESENT"/>
+		<field name="FINGERPRINT_ERROR_HW_UNAVAILABLE"/>
+		<field name="FINGERPRINT_ERROR_LOCKOUT"/>
+		<field name="FINGERPRINT_ERROR_LOCKOUT_PERMANENT"/>
+		<field name="FINGERPRINT_ERROR_NO_FINGERPRINTS"/>
+		<field name="FINGERPRINT_ERROR_NO_SPACE"/>
+		<field name="FINGERPRINT_ERROR_TIMEOUT"/>
+		<field name="FINGERPRINT_ERROR_UNABLE_TO_PROCESS"/>
+		<field name="FINGERPRINT_ERROR_USER_CANCELED"/>
+		<field name="FINGERPRINT_ERROR_VENDOR"/>
+	</class>
+	<class name="android/hardware/fingerprint/FingerprintDialog$AuthenticationCallback" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="onAuthenticationError(ILjava/lang/CharSequence;)V"/>
+		<method name="onAuthenticationFailed()V"/>
+		<method name="onAuthenticationHelp(ILjava/lang/CharSequence;)V"/>
+		<method name="onAuthenticationSucceeded(Landroid/hardware/fingerprint/FingerprintDialog$AuthenticationResult;)V"/>
+	</class>
+	<class name="android/hardware/fingerprint/FingerprintDialog$AuthenticationResult" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="getCryptoObject()Landroid/hardware/fingerprint/FingerprintDialog$CryptoObject;"/>
 	</class>
 	<class name="android/hardware/fingerprint/FingerprintDialog$Builder" since="28">
 		<extends name="java/lang/Object"/>
@@ -16140,12 +16245,21 @@
 		<method name="setSubtitle(Ljava/lang/CharSequence;)Landroid/hardware/fingerprint/FingerprintDialog$Builder;"/>
 		<method name="setTitle(Ljava/lang/CharSequence;)Landroid/hardware/fingerprint/FingerprintDialog$Builder;"/>
 	</class>
-	<class name="android/hardware/fingerprint/FingerprintManager" since="23">
+	<class name="android/hardware/fingerprint/FingerprintDialog$CryptoObject" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>(Ljava/security/Signature;)V"/>
+		<method name="&lt;init>(Ljavax/crypto/Cipher;)V"/>
+		<method name="&lt;init>(Ljavax/crypto/Mac;)V"/>
+		<method name="getCipher()Ljavax/crypto/Cipher;"/>
+		<method name="getMac()Ljavax/crypto/Mac;"/>
+		<method name="getSignature()Ljava/security/Signature;"/>
+	</class>
+	<class name="android/hardware/fingerprint/FingerprintManager" since="23" deprecated="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
-		<method name="authenticate(Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;Landroid/os/CancellationSignal;ILandroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;Landroid/os/Handler;)V"/>
-		<method name="hasEnrolledFingerprints()Z"/>
-		<method name="isHardwareDetected()Z"/>
+		<method name="authenticate(Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;Landroid/os/CancellationSignal;ILandroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;Landroid/os/Handler;)V" deprecated="28"/>
+		<method name="hasEnrolledFingerprints()Z" deprecated="28"/>
+		<method name="isHardwareDetected()Z" deprecated="28"/>
 		<field name="FINGERPRINT_ACQUIRED_GOOD"/>
 		<field name="FINGERPRINT_ACQUIRED_IMAGER_DIRTY"/>
 		<field name="FINGERPRINT_ACQUIRED_INSUFFICIENT"/>
@@ -16153,9 +16267,11 @@
 		<field name="FINGERPRINT_ACQUIRED_TOO_FAST"/>
 		<field name="FINGERPRINT_ACQUIRED_TOO_SLOW"/>
 		<field name="FINGERPRINT_ERROR_CANCELED"/>
+		<field name="FINGERPRINT_ERROR_HW_NOT_PRESENT" since="28"/>
 		<field name="FINGERPRINT_ERROR_HW_UNAVAILABLE"/>
 		<field name="FINGERPRINT_ERROR_LOCKOUT"/>
 		<field name="FINGERPRINT_ERROR_LOCKOUT_PERMANENT" since="27"/>
+		<field name="FINGERPRINT_ERROR_NO_FINGERPRINTS" since="28"/>
 		<field name="FINGERPRINT_ERROR_NO_SPACE"/>
 		<field name="FINGERPRINT_ERROR_TIMEOUT"/>
 		<field name="FINGERPRINT_ERROR_UNABLE_TO_PROCESS"/>
@@ -21563,6 +21679,7 @@
 		<field name="ENCODING_DTS" since="23"/>
 		<field name="ENCODING_DTS_HD" since="23"/>
 		<field name="ENCODING_E_AC3" since="21"/>
+		<field name="ENCODING_E_AC3_JOC" since="28"/>
 		<field name="ENCODING_IEC61937" since="24"/>
 		<field name="ENCODING_INVALID"/>
 		<field name="ENCODING_MP3" since="28"/>
@@ -21594,6 +21711,7 @@
 		<method name="getActivePlaybackConfigurations()Ljava/util/List;" since="26"/>
 		<method name="getActiveRecordingConfigurations()Ljava/util/List;" since="24"/>
 		<method name="getDevices(I)[Landroid/media/AudioDeviceInfo;" since="23"/>
+		<method name="getMicrophones()Ljava/util/List;" since="28"/>
 		<method name="getMode()I"/>
 		<method name="getParameters(Ljava/lang/String;)Ljava/lang/String;" since="5"/>
 		<method name="getProperty(Ljava/lang/String;)Ljava/lang/String;" since="17"/>
@@ -21766,11 +21884,27 @@
 		<method name="getAudioAttributes()Landroid/media/AudioAttributes;"/>
 		<field name="CREATOR"/>
 	</class>
+	<class name="android/media/AudioPresentation" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="getLabels()Ljava/util/Map;"/>
+		<method name="getLocale()Ljava/util/Locale;"/>
+		<method name="getMasteringIndication()I"/>
+		<method name="hasAudioDescription()Z"/>
+		<method name="hasDialogueEnhancement()Z"/>
+		<method name="hasSpokenSubtitles()Z"/>
+		<field name="MASTERED_FOR_3D"/>
+		<field name="MASTERED_FOR_HEADPHONE"/>
+		<field name="MASTERED_FOR_STEREO"/>
+		<field name="MASTERED_FOR_SURROUND"/>
+		<field name="MASTERING_NOT_INDICATED"/>
+	</class>
 	<class name="android/media/AudioRecord" since="3">
 		<extends name="java/lang/Object"/>
 		<implements name="android/media/AudioRouting" since="24"/>
 		<method name="&lt;init>(IIIII)V"/>
 		<method name="addOnRoutingChangedListener(Landroid/media/AudioRecord$OnRoutingChangedListener;Landroid/os/Handler;)V" since="23" deprecated="24"/>
+		<method name="getActiveMicrophones()Ljava/util/List;" since="28"/>
 		<method name="getAudioFormat()I"/>
 		<method name="getAudioSessionId()I" since="16"/>
 		<method name="getAudioSource()I"/>
@@ -21778,6 +21912,7 @@
 		<method name="getChannelConfiguration()I"/>
 		<method name="getChannelCount()I"/>
 		<method name="getFormat()Landroid/media/AudioFormat;" since="23"/>
+		<method name="getMetrics()Landroid/os/PersistableBundle;" since="28"/>
 		<method name="getMinBufferSize(III)I"/>
 		<method name="getNotificationMarkerPosition()I"/>
 		<method name="getPositionNotificationPeriod()I"/>
@@ -21823,6 +21958,15 @@
 		<method name="setAudioFormat(Landroid/media/AudioFormat;)Landroid/media/AudioRecord$Builder;"/>
 		<method name="setAudioSource(I)Landroid/media/AudioRecord$Builder;"/>
 		<method name="setBufferSizeInBytes(I)Landroid/media/AudioRecord$Builder;"/>
+	</class>
+	<class name="android/media/AudioRecord$MetricsConstants" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<field name="CHANNELS"/>
+		<field name="ENCODING"/>
+		<field name="LATENCY"/>
+		<field name="SAMPLERATE"/>
+		<field name="SOURCE"/>
 	</class>
 	<class name="android/media/AudioRecord$OnRecordPositionUpdateListener" since="3">
 		<extends name="java/lang/Object"/>
@@ -21883,6 +22027,7 @@
 		<method name="getChannelCount()I"/>
 		<method name="getFormat()Landroid/media/AudioFormat;" since="23"/>
 		<method name="getMaxVolume()F"/>
+		<method name="getMetrics()Landroid/os/PersistableBundle;" since="28"/>
 		<method name="getMinBufferSize(III)I"/>
 		<method name="getMinVolume()F"/>
 		<method name="getNativeFrameCount()I" deprecated="19"/>
@@ -21918,6 +22063,7 @@
 		<method name="setPlaybackRate(I)I"/>
 		<method name="setPositionNotificationPeriod(I)I"/>
 		<method name="setPreferredDevice(Landroid/media/AudioDeviceInfo;)Z" since="23"/>
+		<method name="setPresentation(Landroid/media/AudioPresentation;)I" since="28"/>
 		<method name="setState(I)V" deprecated="19"/>
 		<method name="setStereoVolume(FF)I" deprecated="21"/>
 		<method name="setStreamEventCallback(Ljava/util/concurrent/Executor;Landroid/media/AudioTrack$StreamEventCallback;)V" since="28"/>
@@ -21960,6 +22106,15 @@
 		<method name="setPerformanceMode(I)Landroid/media/AudioTrack$Builder;" since="26"/>
 		<method name="setSessionId(I)Landroid/media/AudioTrack$Builder;"/>
 		<method name="setTransferMode(I)Landroid/media/AudioTrack$Builder;"/>
+	</class>
+	<class name="android/media/AudioTrack$MetricsConstants" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<field name="CHANNELMASK"/>
+		<field name="CONTENTTYPE"/>
+		<field name="SAMPLERATE"/>
+		<field name="STREAMTYPE"/>
+		<field name="USAGE"/>
 	</class>
 	<class name="android/media/AudioTrack$OnPlaybackPositionUpdateListener" since="3">
 		<extends name="java/lang/Object"/>
@@ -22928,11 +23083,13 @@
 		<method name="getKeyRequest([B[BLjava/lang/String;ILjava/util/HashMap;)Landroid/media/MediaDrm$KeyRequest;"/>
 		<method name="getMaxHdcpLevel()I" since="28"/>
 		<method name="getMaxSessionCount()I" since="28"/>
+		<method name="getMetrics()Landroid/os/PersistableBundle;" since="28"/>
 		<method name="getOpenSessionCount()I" since="28"/>
 		<method name="getPropertyByteArray(Ljava/lang/String;)[B"/>
 		<method name="getPropertyString(Ljava/lang/String;)Ljava/lang/String;"/>
 		<method name="getProvisionRequest()Landroid/media/MediaDrm$ProvisionRequest;"/>
 		<method name="getSecureStop([B)[B" since="22"/>
+		<method name="getSecureStopIds()Ljava/util/List;" since="28"/>
 		<method name="getSecureStops()Ljava/util/List;"/>
 		<method name="getSecurityLevel([B)I" since="28"/>
 		<method name="isCryptoSchemeSupported(Ljava/util/UUID;)Z"/>
@@ -22942,9 +23099,11 @@
 		<method name="provideProvisionResponse([B)V"/>
 		<method name="queryKeyStatus([B)Ljava/util/HashMap;"/>
 		<method name="release()V" deprecated="28"/>
-		<method name="releaseAllSecureStops()V" since="22"/>
+		<method name="releaseAllSecureStops()V" since="22" deprecated="28"/>
 		<method name="releaseSecureStops([B)V"/>
+		<method name="removeAllSecureStops()V" since="28"/>
 		<method name="removeKeys([B)V"/>
+		<method name="removeSecureStop([B)V" since="28"/>
 		<method name="restoreKeys([B[B)V"/>
 		<method name="setOnEventListener(Landroid/media/MediaDrm$OnEventListener;)V"/>
 		<method name="setOnExpirationUpdateListener(Landroid/media/MediaDrm$OnExpirationUpdateListener;Landroid/os/Handler;)V" since="23"/>
@@ -23019,6 +23178,45 @@
 		<method name="&lt;init>()V"/>
 		<method name="getDiagnosticInfo()Ljava/lang/String;"/>
 	</class>
+	<class name="android/media/MediaDrm$MetricsConstants" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<field name="CLOSE_SESSION_ERROR_COUNT"/>
+		<field name="CLOSE_SESSION_ERROR_LIST"/>
+		<field name="CLOSE_SESSION_OK_COUNT"/>
+		<field name="EVENT_KEY_EXPIRED_COUNT"/>
+		<field name="EVENT_KEY_NEEDED_COUNT"/>
+		<field name="EVENT_PROVISION_REQUIRED_COUNT"/>
+		<field name="EVENT_SESSION_RECLAIMED_COUNT"/>
+		<field name="EVENT_VENDOR_DEFINED_COUNT"/>
+		<field name="GET_DEVICE_UNIQUE_ID_ERROR_COUNT"/>
+		<field name="GET_DEVICE_UNIQUE_ID_ERROR_LIST"/>
+		<field name="GET_DEVICE_UNIQUE_ID_OK_COUNT"/>
+		<field name="GET_KEY_REQUEST_ERROR_COUNT"/>
+		<field name="GET_KEY_REQUEST_ERROR_LIST"/>
+		<field name="GET_KEY_REQUEST_OK_COUNT"/>
+		<field name="GET_KEY_REQUEST_OK_TIME_MICROS"/>
+		<field name="GET_PROVISION_REQUEST_ERROR_COUNT"/>
+		<field name="GET_PROVISION_REQUEST_ERROR_LIST"/>
+		<field name="GET_PROVISION_REQUEST_OK_COUNT"/>
+		<field name="KEY_STATUS_EXPIRED_COUNT"/>
+		<field name="KEY_STATUS_INTERNAL_ERROR_COUNT"/>
+		<field name="KEY_STATUS_OUTPUT_NOT_ALLOWED_COUNT"/>
+		<field name="KEY_STATUS_PENDING_COUNT"/>
+		<field name="KEY_STATUS_USABLE_COUNT"/>
+		<field name="OPEN_SESSION_ERROR_COUNT"/>
+		<field name="OPEN_SESSION_ERROR_LIST"/>
+		<field name="OPEN_SESSION_OK_COUNT"/>
+		<field name="PROVIDE_KEY_RESPONSE_ERROR_COUNT"/>
+		<field name="PROVIDE_KEY_RESPONSE_ERROR_LIST"/>
+		<field name="PROVIDE_KEY_RESPONSE_OK_COUNT"/>
+		<field name="PROVIDE_KEY_RESPONSE_OK_TIME_MICROS"/>
+		<field name="PROVIDE_PROVISION_RESPONSE_ERROR_COUNT"/>
+		<field name="PROVIDE_PROVISION_RESPONSE_ERROR_LIST"/>
+		<field name="PROVIDE_PROVISION_RESPONSE_OK_COUNT"/>
+		<field name="SESSION_END_TIMES_MS"/>
+		<field name="SESSION_START_TIMES_MS"/>
+	</class>
 	<class name="android/media/MediaDrm$OnEventListener" since="18">
 		<extends name="java/lang/Object"/>
 		<method name="onEvent(Landroid/media/MediaDrm;[BII[B)V"/>
@@ -23053,6 +23251,7 @@
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
 		<method name="advance()Z"/>
+		<method name="getAudioPresentations(I)Ljava/util/List;" since="28"/>
 		<method name="getCachedDuration()J"/>
 		<method name="getCasInfo(I)Landroid/media/MediaExtractor$CasInfo;" since="26"/>
 		<method name="getDrmInitData()Landroid/media/DrmInitData;" since="24"/>
@@ -23060,6 +23259,7 @@
 		<method name="getPsshInfo()Ljava/util/Map;" since="18"/>
 		<method name="getSampleCryptoInfo(Landroid/media/MediaCodec$CryptoInfo;)Z"/>
 		<method name="getSampleFlags()I"/>
+		<method name="getSampleSize()J" since="28"/>
 		<method name="getSampleTime()J"/>
 		<method name="getSampleTrackIndex()I"/>
 		<method name="getTrackCount()I"/>
@@ -23742,6 +23942,7 @@
 		<extends name="java/lang/Object"/>
 		<implements name="android/media/AudioRouting" since="28"/>
 		<method name="&lt;init>()V"/>
+		<method name="getActiveMicrophones()Ljava/util/List;" since="28"/>
 		<method name="getAudioSourceMax()I" since="4"/>
 		<method name="getMaxAmplitude()I"/>
 		<method name="getMetrics()Landroid/os/PersistableBundle;" since="26"/>
@@ -24058,6 +24259,43 @@
 		<method name="getAnchorMediaTimeUs()J"/>
 		<method name="getAnchorSytemNanoTime()J"/>
 		<method name="getMediaClockRate()F"/>
+	</class>
+	<class name="android/media/MicrophoneInfo" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="getChannelMapping()Ljava/util/List;"/>
+		<method name="getDescription()Ljava/lang/String;"/>
+		<method name="getDirectionality()I"/>
+		<method name="getFrequencyResponse()Ljava/util/List;"/>
+		<method name="getGroup()I"/>
+		<method name="getId()I"/>
+		<method name="getIndexInTheGroup()I"/>
+		<method name="getLocation()I"/>
+		<method name="getMaxSpl()F"/>
+		<method name="getMinSpl()F"/>
+		<method name="getOrientation()Landroid/media/MicrophoneInfo$Coordinate3F;"/>
+		<method name="getPosition()Landroid/media/MicrophoneInfo$Coordinate3F;"/>
+		<method name="getSensitivity()F"/>
+		<method name="getType()I"/>
+		<field name="CHANNEL_MAPPING_DIRECT"/>
+		<field name="CHANNEL_MAPPING_PROCESSED"/>
+		<field name="DIRECTIONALITY_BI_DIRECTIONAL"/>
+		<field name="DIRECTIONALITY_CARDIOID"/>
+		<field name="DIRECTIONALITY_HYPER_CARDIOID"/>
+		<field name="DIRECTIONALITY_OMNI"/>
+		<field name="DIRECTIONALITY_SUPER_CARDIOID"/>
+		<field name="DIRECTIONALITY_UNKNOWN"/>
+		<field name="LOCATION_MAINBODY"/>
+		<field name="LOCATION_MAINBODY_MOVABLE"/>
+		<field name="LOCATION_PERIPHERAL"/>
+		<field name="LOCATION_UNKNOWN"/>
+	</class>
+	<class name="android/media/MicrophoneInfo$Coordinate3F" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>(Landroid/media/MicrophoneInfo;)V"/>
+		<field name="x"/>
+		<field name="y"/>
+		<field name="z"/>
 	</class>
 	<class name="android/media/NotProvisionedException" since="18">
 		<extends name="android/media/MediaDrmException"/>
@@ -28127,10 +28365,14 @@
 		<field name="ACTION_NDEF_DISCOVERED" since="10"/>
 		<field name="ACTION_TAG_DISCOVERED"/>
 		<field name="ACTION_TECH_DISCOVERED" since="10"/>
+		<field name="ACTION_TRANSACTION_DETECTED" since="28"/>
 		<field name="EXTRA_ADAPTER_STATE" since="18"/>
+		<field name="EXTRA_AID" since="28"/>
+		<field name="EXTRA_DATA" since="28"/>
 		<field name="EXTRA_ID"/>
 		<field name="EXTRA_NDEF_MESSAGES"/>
 		<field name="EXTRA_READER_PRESENCE_CHECK_DELAY" since="19"/>
+		<field name="EXTRA_SE_NAME" since="28"/>
 		<field name="EXTRA_TAG" since="10"/>
 		<field name="FLAG_READER_NFC_A" since="19"/>
 		<field name="FLAG_READER_NFC_B" since="19"/>
@@ -32647,7 +32889,7 @@
 		<field name="DISALLOW_CONFIG_CREDENTIALS" since="18"/>
 		<field name="DISALLOW_CONFIG_DATE_TIME" since="28"/>
 		<field name="DISALLOW_CONFIG_LOCALE" since="28"/>
-		<field name="DISALLOW_CONFIG_LOCATION_MODE" since="28"/>
+		<field name="DISALLOW_CONFIG_LOCATION" since="28"/>
 		<field name="DISALLOW_CONFIG_MOBILE_NETWORKS" since="21"/>
 		<field name="DISALLOW_CONFIG_SCREEN_TIMEOUT" since="28"/>
 		<field name="DISALLOW_CONFIG_TETHERING" since="21"/>
@@ -32666,6 +32908,7 @@
 		<field name="DISALLOW_NETWORK_RESET" since="23"/>
 		<field name="DISALLOW_OUTGOING_BEAM" since="22"/>
 		<field name="DISALLOW_OUTGOING_CALLS" since="21"/>
+		<field name="DISALLOW_PRINTING" since="28"/>
 		<field name="DISALLOW_REMOVE_MANAGED_PROFILE" since="26"/>
 		<field name="DISALLOW_REMOVE_USER" since="18"/>
 		<field name="DISALLOW_SAFE_BOOT" since="23"/>
@@ -36606,6 +36849,19 @@
 		<field name="WIFI_WATCHDOG_PING_TIMEOUT_MS" deprecated="16"/>
 		<field name="WINDOW_ANIMATION_SCALE" deprecated="17"/>
 	</class>
+	<class name="android/provider/SettingsSlicesContract" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<field name="AUTHORITY"/>
+		<field name="BASE_URI"/>
+		<field name="KEY_AIRPLANE_MODE"/>
+		<field name="KEY_BATTERY_SAVER"/>
+		<field name="KEY_BLUETOOTH"/>
+		<field name="KEY_LOCATION"/>
+		<field name="KEY_WIFI"/>
+		<field name="PATH_SETTING_ACTION"/>
+		<field name="PATH_SETTING_INTENT"/>
+	</class>
 	<class name="android/provider/SyncStateContract" since="5">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
@@ -38571,11 +38827,95 @@
 		<implements name="android/sax/EndTextElementListener"/>
 		<implements name="android/sax/StartElementListener"/>
 	</class>
+	<class name="android/se/omapi/Channel" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="close()V"/>
+		<method name="getSelectResponse()[B"/>
+		<method name="getSession()Landroid/se/omapi/Session;"/>
+		<method name="isBasicChannel()Z"/>
+		<method name="isClosed()Z"/>
+		<method name="selectNext()Z"/>
+		<method name="transmit([B)[B"/>
+	</class>
+	<class name="android/se/omapi/ISecureElementListener" since="28">
+		<extends name="java/lang/Object"/>
+		<implements name="android/os/IInterface"/>
+		<method name="serviceConnected()V"/>
+	</class>
+	<class name="android/se/omapi/ISecureElementListener$Stub" since="28">
+		<extends name="android/os/Binder"/>
+		<implements name="android/se/omapi/ISecureElementListener"/>
+		<method name="&lt;init>()V"/>
+		<method name="asInterface(Landroid/os/IBinder;)Landroid/se/omapi/ISecureElementListener;"/>
+	</class>
+	<class name="android/se/omapi/Reader" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="closeSessions()V"/>
+		<method name="getName()Ljava/lang/String;"/>
+		<method name="getSEService()Landroid/se/omapi/SEService;"/>
+		<method name="isSecureElementPresent()Z"/>
+		<method name="openSession()Landroid/se/omapi/Session;"/>
+	</class>
+	<class name="android/se/omapi/SEService" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>(Landroid/content/Context;Landroid/se/omapi/ISecureElementListener;)V"/>
+		<method name="getReaders()[Landroid/se/omapi/Reader;"/>
+		<method name="getVersion()Ljava/lang/String;"/>
+		<method name="isConnected()Z"/>
+		<method name="shutdown()V"/>
+	</class>
+	<class name="android/se/omapi/Session" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="close()V"/>
+		<method name="closeChannels()V"/>
+		<method name="getATR()[B"/>
+		<method name="getReader()Landroid/se/omapi/Reader;"/>
+		<method name="isClosed()Z"/>
+		<method name="openBasicChannel([B)Landroid/se/omapi/Channel;"/>
+		<method name="openBasicChannel([BB)Landroid/se/omapi/Channel;"/>
+		<method name="openLogicalChannel([B)Landroid/se/omapi/Channel;"/>
+		<method name="openLogicalChannel([BB)Landroid/se/omapi/Channel;"/>
+	</class>
 	<class name="android/security/AttestedKeyPair" since="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
 		<method name="getAttestationRecord()Ljava/util/List;"/>
 		<method name="getKeyPair()Ljava/security/KeyPair;"/>
+	</class>
+	<class name="android/security/ConfirmationAlreadyPresentingException" since="28">
+		<extends name="java/lang/Exception"/>
+		<method name="&lt;init>()V"/>
+		<method name="&lt;init>(Ljava/lang/String;)V"/>
+	</class>
+	<class name="android/security/ConfirmationCallback" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="onConfirmedByUser([B)V"/>
+		<method name="onDismissedByApplication()V"/>
+		<method name="onDismissedByUser()V"/>
+		<method name="onError(Ljava/lang/Exception;)V"/>
+	</class>
+	<class name="android/security/ConfirmationDialog" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="cancelPrompt()V"/>
+		<method name="isSupported()Z"/>
+		<method name="presentPrompt(Ljava/util/concurrent/Executor;Landroid/security/ConfirmationCallback;)V"/>
+	</class>
+	<class name="android/security/ConfirmationDialog$Builder" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="build(Landroid/content/Context;)Landroid/security/ConfirmationDialog;"/>
+		<method name="setExtraData([B)Landroid/security/ConfirmationDialog$Builder;"/>
+		<method name="setPromptText(Ljava/lang/CharSequence;)Landroid/security/ConfirmationDialog$Builder;"/>
+	</class>
+	<class name="android/security/ConfirmationNotAvailableException" since="28">
+		<extends name="java/lang/Exception"/>
+		<method name="&lt;init>()V"/>
+		<method name="&lt;init>(Ljava/lang/String;)V"/>
 	</class>
 	<class name="android/security/KeyChain" since="14">
 		<extends name="java/lang/Object"/>
@@ -38687,8 +39027,10 @@
 		<method name="isInvalidatedByBiometricEnrollment()Z" since="24"/>
 		<method name="isRandomizedEncryptionRequired()Z"/>
 		<method name="isStrongBoxBacked()Z" since="28"/>
+		<method name="isTrustedUserPresenceRequired()Z" since="28"/>
 		<method name="isUserAuthenticationRequired()Z"/>
 		<method name="isUserAuthenticationValidWhileOnBody()Z" since="24"/>
+		<method name="isUserConfirmationRequired()Z" since="28"/>
 	</class>
 	<class name="android/security/keystore/KeyGenParameterSpec$Builder" since="23">
 		<extends name="java/lang/Object"/>
@@ -38712,9 +39054,11 @@
 		<method name="setKeyValidityStart(Ljava/util/Date;)Landroid/security/keystore/KeyGenParameterSpec$Builder;"/>
 		<method name="setRandomizedEncryptionRequired(Z)Landroid/security/keystore/KeyGenParameterSpec$Builder;"/>
 		<method name="setSignaturePaddings([Ljava/lang/String;)Landroid/security/keystore/KeyGenParameterSpec$Builder;"/>
+		<method name="setTrustedUserPresenceRequired(Z)Landroid/security/keystore/KeyGenParameterSpec$Builder;" since="28"/>
 		<method name="setUserAuthenticationRequired(Z)Landroid/security/keystore/KeyGenParameterSpec$Builder;"/>
 		<method name="setUserAuthenticationValidWhileOnBody(Z)Landroid/security/keystore/KeyGenParameterSpec$Builder;" since="24"/>
 		<method name="setUserAuthenticationValidityDurationSeconds(I)Landroid/security/keystore/KeyGenParameterSpec$Builder;"/>
+		<method name="setUserConfirmationRequired(Z)Landroid/security/keystore/KeyGenParameterSpec$Builder;" since="28"/>
 	</class>
 	<class name="android/security/keystore/KeyInfo" since="23">
 		<extends name="java/lang/Object"/>
@@ -38734,9 +39078,11 @@
 		<method name="getUserAuthenticationValidityDurationSeconds()I"/>
 		<method name="isInsideSecureHardware()Z"/>
 		<method name="isInvalidatedByBiometricEnrollment()Z" since="24"/>
+		<method name="isTrustedUserPresenceRequired()Z" since="28"/>
 		<method name="isUserAuthenticationRequired()Z"/>
 		<method name="isUserAuthenticationRequirementEnforcedBySecureHardware()Z"/>
 		<method name="isUserAuthenticationValidWhileOnBody()Z" since="24"/>
+		<method name="isUserConfirmationRequired()Z" since="28"/>
 	</class>
 	<class name="android/security/keystore/KeyNotYetValidException" since="23">
 		<extends name="java/security/InvalidKeyException"/>
@@ -38807,6 +39153,7 @@
 		<method name="isRandomizedEncryptionRequired()Z"/>
 		<method name="isUserAuthenticationRequired()Z"/>
 		<method name="isUserAuthenticationValidWhileOnBody()Z" since="24"/>
+		<method name="isUserConfirmationRequired()Z" since="28"/>
 	</class>
 	<class name="android/security/keystore/KeyProtection$Builder" since="23">
 		<extends name="java/lang/Object"/>
@@ -38825,6 +39172,7 @@
 		<method name="setUserAuthenticationRequired(Z)Landroid/security/keystore/KeyProtection$Builder;"/>
 		<method name="setUserAuthenticationValidWhileOnBody(Z)Landroid/security/keystore/KeyProtection$Builder;" since="24"/>
 		<method name="setUserAuthenticationValidityDurationSeconds(I)Landroid/security/keystore/KeyProtection$Builder;"/>
+		<method name="setUserConfirmationRequired(Z)Landroid/security/keystore/KeyProtection$Builder;" since="28"/>
 	</class>
 	<class name="android/security/keystore/StrongBoxUnavailableException" since="28">
 		<extends name="java/security/ProviderException"/>
@@ -38832,6 +39180,12 @@
 	</class>
 	<class name="android/security/keystore/UserNotAuthenticatedException" since="23">
 		<extends name="java/security/InvalidKeyException"/>
+		<method name="&lt;init>()V"/>
+		<method name="&lt;init>(Ljava/lang/String;)V"/>
+		<method name="&lt;init>(Ljava/lang/String;Ljava/lang/Throwable;)V"/>
+	</class>
+	<class name="android/security/keystore/UserPresenceUnavailableException" since="28">
+		<extends name="java/security/InvalidAlgorithmParameterException"/>
 		<method name="&lt;init>()V"/>
 		<method name="&lt;init>(Ljava/lang/String;)V"/>
 		<method name="&lt;init>(Ljava/lang/String;Ljava/lang/Throwable;)V"/>
@@ -38912,6 +39266,20 @@
 		<method name="setValue(Landroid/view/autofill/AutofillId;Landroid/view/autofill/AutofillValue;Landroid/widget/RemoteViews;)Landroid/service/autofill/Dataset$Builder;"/>
 		<method name="setValue(Landroid/view/autofill/AutofillId;Landroid/view/autofill/AutofillValue;Ljava/util/regex/Pattern;)Landroid/service/autofill/Dataset$Builder;" since="28"/>
 		<method name="setValue(Landroid/view/autofill/AutofillId;Landroid/view/autofill/AutofillValue;Ljava/util/regex/Pattern;Landroid/widget/RemoteViews;)Landroid/service/autofill/Dataset$Builder;" since="28"/>
+	</class>
+	<class name="android/service/autofill/DateTransformation" since="28">
+		<extends name="java/lang/Object"/>
+		<implements name="android/os/Parcelable"/>
+		<implements name="android/service/autofill/Transformation"/>
+		<method name="&lt;init>(Landroid/view/autofill/AutofillId;Ljava/text/DateFormat;)V"/>
+		<field name="CREATOR"/>
+	</class>
+	<class name="android/service/autofill/DateValueSanitizer" since="28">
+		<extends name="java/lang/Object"/>
+		<implements name="android/os/Parcelable"/>
+		<implements name="android/service/autofill/Sanitizer"/>
+		<method name="&lt;init>(Ljava/text/DateFormat;)V"/>
+		<field name="CREATOR"/>
 	</class>
 	<class name="android/service/autofill/FieldClassification" since="28">
 		<extends name="java/lang/Object"/>
@@ -39090,6 +39458,7 @@
 		<implements name="android/os/Parcelable"/>
 		<method name="&lt;init>()V"/>
 		<method name="getFieldClassificationAlgorithm()Ljava/lang/String;"/>
+		<method name="getId()Ljava/lang/String;"/>
 		<method name="getMaxFieldClassificationIdsSize()I"/>
 		<method name="getMaxUserDataSize()I"/>
 		<method name="getMaxValueLength()I"/>
@@ -39098,7 +39467,7 @@
 	</class>
 	<class name="android/service/autofill/UserData$Builder" since="28">
 		<extends name="java/lang/Object"/>
-		<method name="&lt;init>(Ljava/lang/String;Ljava/lang/String;)V"/>
+		<method name="&lt;init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V"/>
 		<method name="add(Ljava/lang/String;Ljava/lang/String;)Landroid/service/autofill/UserData$Builder;"/>
 		<method name="build()Landroid/service/autofill/UserData;"/>
 		<method name="setFieldClassificationAlgorithm(Ljava/lang/String;Landroid/os/Bundle;)Landroid/service/autofill/UserData$Builder;"/>
@@ -39985,11 +40354,6 @@
 		<method name="&lt;init>(Ljava/lang/String;ILjava/lang/Throwable;)V"/>
 		<field name="errno"/>
 	</class>
-	<class name="android/system/Int32Ref" since="28">
-		<extends name="java/lang/Object"/>
-		<method name="&lt;init>(I)V"/>
-		<field name="value"/>
-	</class>
 	<class name="android/system/Int64Ref" since="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(J)V"/>
@@ -40092,7 +40456,6 @@
 		<method name="umask(I)I"/>
 		<method name="uname()Landroid/system/StructUtsname;"/>
 		<method name="unsetenv(Ljava/lang/String;)V"/>
-		<method name="waitpid(ILandroid/system/Int32Ref;I)I" since="28"/>
 		<method name="waitpid(ILandroid/util/MutableInt;I)I" removed="28"/>
 		<method name="write(Ljava/io/FileDescriptor;Ljava/nio/ByteBuffer;)I"/>
 		<method name="write(Ljava/io/FileDescriptor;[BII)I"/>
@@ -40658,6 +41021,7 @@
 		<method name="&lt;init>()V"/>
 		<method name="answer(I)V"/>
 		<method name="conference(Landroid/telecom/Call;)V"/>
+		<method name="deflect(Landroid/net/Uri;)V" since="28"/>
 		<method name="disconnect()V"/>
 		<method name="getCannedTextResponses()Ljava/util/List;"/>
 		<method name="getChildren()Ljava/util/List;"/>
@@ -40769,6 +41133,7 @@
 		<field name="CAPABILITY_SUPPORTS_VT_REMOTE_BIDIRECTIONAL"/>
 		<field name="CAPABILITY_SUPPORTS_VT_REMOTE_RX"/>
 		<field name="CAPABILITY_SUPPORTS_VT_REMOTE_TX"/>
+		<field name="CAPABILITY_SUPPORT_DEFLECT" since="28"/>
 		<field name="CAPABILITY_SUPPORT_HOLD"/>
 		<field name="CAPABILITY_SWAP_CONFERENCE"/>
 		<field name="PROPERTY_ASSISTED_DIALING_USED" since="28"/>
@@ -40917,6 +41282,7 @@
 		<method name="onAnswer(I)V"/>
 		<method name="onCallAudioStateChanged(Landroid/telecom/CallAudioState;)V"/>
 		<method name="onCallEvent(Ljava/lang/String;Landroid/os/Bundle;)V" since="25"/>
+		<method name="onDeflect(Landroid/net/Uri;)V" since="28"/>
 		<method name="onDisconnect()V"/>
 		<method name="onExtrasChanged(Landroid/os/Bundle;)V" since="25"/>
 		<method name="onHandoverComplete()V" since="28"/>
@@ -40985,6 +41351,7 @@
 		<field name="CAPABILITY_SUPPORTS_VT_REMOTE_BIDIRECTIONAL"/>
 		<field name="CAPABILITY_SUPPORTS_VT_REMOTE_RX"/>
 		<field name="CAPABILITY_SUPPORTS_VT_REMOTE_TX"/>
+		<field name="CAPABILITY_SUPPORT_DEFLECT" since="28"/>
 		<field name="CAPABILITY_SUPPORT_HOLD"/>
 		<field name="CAPABILITY_SWAP_CONFERENCE"/>
 		<field name="EVENT_CALL_MERGE_FAILED" since="25"/>
@@ -41797,6 +42164,7 @@
 		<extends name="java/lang/Object" removed="28"/>
 		<implements name="android/os/Parcelable" removed="28"/>
 		<method name="&lt;init>()V"/>
+		<method name="getBandwidth()I" since="28"/>
 		<method name="getCi()I"/>
 		<method name="getEarfcn()I" since="24"/>
 		<method name="getMcc()I" deprecated="28"/>
@@ -41842,8 +42210,13 @@
 		<extends name="java/lang/Object"/>
 		<implements name="android/os/Parcelable"/>
 		<method name="&lt;init>()V"/>
+		<method name="getCellConnectionStatus()I" since="28"/>
 		<method name="getTimeStamp()J"/>
 		<method name="isRegistered()Z"/>
+		<field name="CONNECTION_NONE" since="28"/>
+		<field name="CONNECTION_PRIMARY_SERVING" since="28"/>
+		<field name="CONNECTION_SECONDARY_SERVING" since="28"/>
+		<field name="CONNECTION_UNKNOWN" since="28"/>
 		<field name="CREATOR"/>
 	</class>
 	<class name="android/telephony/CellInfoCdma" since="17">
@@ -41951,10 +42324,10 @@
 		<method name="create(Landroid/content/Context;Landroid/telephony/mbms/MbmsDownloadSessionCallback;ILandroid/os/Handler;)Landroid/telephony/MbmsDownloadSession;"/>
 		<method name="create(Landroid/content/Context;Landroid/telephony/mbms/MbmsDownloadSessionCallback;Landroid/os/Handler;)Landroid/telephony/MbmsDownloadSession;"/>
 		<method name="download(Landroid/telephony/mbms/DownloadRequest;)I"/>
-		<method name="getDownloadStatus(Landroid/telephony/mbms/DownloadRequest;Landroid/telephony/mbms/FileInfo;)I"/>
 		<method name="getTempFileRootDirectory()Ljava/io/File;"/>
 		<method name="listPendingDownloads()Ljava/util/List;"/>
 		<method name="registerStateCallback(Landroid/telephony/mbms/DownloadRequest;Landroid/telephony/mbms/DownloadStateCallback;Landroid/os/Handler;)I"/>
+		<method name="requestDownloadState(Landroid/telephony/mbms/DownloadRequest;Landroid/telephony/mbms/FileInfo;)V"/>
 		<method name="requestUpdateFileServices(Ljava/util/List;)V"/>
 		<method name="resetDownloadKnowledge(Landroid/telephony/mbms/DownloadRequest;)V"/>
 		<method name="setTempFileRootDirectory(Ljava/io/File;)V"/>
@@ -42141,6 +42514,9 @@
 		<method name="&lt;init>(Landroid/os/Parcel;)V"/>
 		<method name="&lt;init>(Landroid/telephony/ServiceState;)V"/>
 		<method name="copyFrom(Landroid/telephony/ServiceState;)V"/>
+		<method name="getCellBandwidths()[I" since="28"/>
+		<method name="getChannelNumber()I" since="28"/>
+		<method name="getDuplexMode()I" since="28"/>
 		<method name="getIsManualSelection()Z"/>
 		<method name="getNetworkId()I" since="28"/>
 		<method name="getOperatorAlphaLong()Ljava/lang/String;"/>
@@ -42156,6 +42532,9 @@
 		<method name="setStateOff()V"/>
 		<method name="setStateOutOfService()V"/>
 		<field name="CREATOR"/>
+		<field name="DUPLEX_MODE_FDD" since="28"/>
+		<field name="DUPLEX_MODE_TDD" since="28"/>
+		<field name="DUPLEX_MODE_UNKNOWN" since="28"/>
 		<field name="STATE_EMERGENCY_ONLY"/>
 		<field name="STATE_IN_SERVICE"/>
 		<field name="STATE_OUT_OF_SERVICE"/>
@@ -42864,6 +43243,7 @@
 		<method name="&lt;init>()V"/>
 		<field name="ERROR_CANNOT_CHANGE_TEMP_FILE_ROOT"/>
 		<field name="ERROR_UNKNOWN_DOWNLOAD_REQUEST"/>
+		<field name="ERROR_UNKNOWN_FILE_INFO"/>
 	</class>
 	<class name="android/telephony/mbms/MbmsErrors$GeneralErrors" since="28">
 		<extends name="java/lang/Object"/>
@@ -44531,8 +44911,14 @@
 		<implements name="android/text/style/LeadingMarginSpan"/>
 		<method name="&lt;init>()V"/>
 		<method name="&lt;init>(I)V"/>
+		<method name="&lt;init>(III)V" since="28"/>
 		<method name="&lt;init>(Landroid/os/Parcel;)V" since="3"/>
 		<method name="getColor()I"/>
+		<method name="getGapWidth()I" since="28"/>
+		<method name="getStripeWidth()I" since="28"/>
+		<field name="STANDARD_COLOR" since="28"/>
+		<field name="STANDARD_GAP_WIDTH_PX" since="28"/>
+		<field name="STANDARD_STRIPE_WIDTH_PX" since="28"/>
 	</class>
 	<class name="android/text/style/RasterizerSpan" since="1" removed="26">
 		<extends name="android/text/style/CharacterStyle"/>
@@ -44893,6 +45279,11 @@
 		<method name="addLinks(Landroid/widget/TextView;Ljava/util/regex/Pattern;Ljava/lang/String;)V"/>
 		<method name="addLinks(Landroid/widget/TextView;Ljava/util/regex/Pattern;Ljava/lang/String;Landroid/text/util/Linkify$MatchFilter;Landroid/text/util/Linkify$TransformFilter;)V"/>
 		<method name="addLinks(Landroid/widget/TextView;Ljava/util/regex/Pattern;Ljava/lang/String;[Ljava/lang/String;Landroid/text/util/Linkify$MatchFilter;Landroid/text/util/Linkify$TransformFilter;)V" since="24"/>
+		<method name="addLinksAsync(Landroid/text/Spannable;Landroid/view/textclassifier/TextClassifier;I)Ljava/util/concurrent/Future;" since="28"/>
+		<method name="addLinksAsync(Landroid/text/Spannable;Landroid/view/textclassifier/TextClassifier;Landroid/view/textclassifier/TextLinks$Options;)Ljava/util/concurrent/Future;" since="28"/>
+		<method name="addLinksAsync(Landroid/text/Spannable;Landroid/view/textclassifier/TextClassifier;Landroid/view/textclassifier/TextLinks$Options;Ljava/util/concurrent/Executor;Ljava/util/function/Consumer;)Ljava/util/concurrent/Future;" since="28"/>
+		<method name="addLinksAsync(Landroid/widget/TextView;Landroid/view/textclassifier/TextLinks$Options;)Ljava/util/concurrent/Future;" since="28"/>
+		<method name="addLinksAsync(Landroid/widget/TextView;Landroid/view/textclassifier/TextLinks$Options;Ljava/util/concurrent/Executor;Ljava/util/function/Consumer;)Ljava/util/concurrent/Future;" since="28"/>
 		<field name="ALL"/>
 		<field name="EMAIL_ADDRESSES"/>
 		<field name="MAP_ADDRESSES"/>
@@ -45337,6 +45728,7 @@
 		<field name="DENSITY_360" since="23"/>
 		<field name="DENSITY_400" since="19"/>
 		<field name="DENSITY_420" since="23"/>
+		<field name="DENSITY_440" since="28"/>
 		<field name="DENSITY_560" since="21"/>
 		<field name="DENSITY_DEFAULT" since="4"/>
 		<field name="DENSITY_DEVICE_STABLE" since="24"/>
@@ -47715,7 +48107,9 @@
 		<method name="getNextFocusRightId()I"/>
 		<method name="getNextFocusUpId()I"/>
 		<method name="getOnFocusChangeListener()Landroid/view/View$OnFocusChangeListener;"/>
+		<method name="getOutlineAmbientShadowColor()I" since="28"/>
 		<method name="getOutlineProvider()Landroid/view/ViewOutlineProvider;" since="21"/>
+		<method name="getOutlineSpotShadowColor()I" since="28"/>
 		<method name="getOverScrollMode()I" since="9"/>
 		<method name="getOverlay()Landroid/view/ViewOverlay;" since="18"/>
 		<method name="getPaddingBottom()I"/>
@@ -47844,6 +48238,7 @@
 		<method name="isTextDirectionResolved()Z" since="19"/>
 		<method name="isVerticalFadingEdgeEnabled()Z"/>
 		<method name="isVerticalScrollBarEnabled()Z"/>
+		<method name="isVisibleToUserForAutofill(I)Z" since="28"/>
 		<method name="jumpDrawablesToCurrentState()V" since="11"/>
 		<method name="keyboardNavigationClusterSearch(Landroid/view/View;I)Landroid/view/View;" since="26"/>
 		<method name="layout(IIII)V"/>
@@ -48031,7 +48426,9 @@
 		<method name="setOnScrollChangeListener(Landroid/view/View$OnScrollChangeListener;)V" since="23"/>
 		<method name="setOnSystemUiVisibilityChangeListener(Landroid/view/View$OnSystemUiVisibilityChangeListener;)V" since="11"/>
 		<method name="setOnTouchListener(Landroid/view/View$OnTouchListener;)V"/>
+		<method name="setOutlineAmbientShadowColor(I)V" since="28"/>
 		<method name="setOutlineProvider(Landroid/view/ViewOutlineProvider;)V" since="21"/>
+		<method name="setOutlineSpotShadowColor(I)V" since="28"/>
 		<method name="setOverScrollMode(I)V" since="9"/>
 		<method name="setPadding(IIII)V"/>
 		<method name="setPaddingRelative(IIII)V" since="17"/>
@@ -48554,8 +48951,6 @@
 		<method name="measureChildren(II)V"/>
 		<method name="offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V"/>
 		<method name="offsetRectIntoDescendantCoords(Landroid/view/View;Landroid/graphics/Rect;)V"/>
-		<method name="onDebugDraw(Landroid/graphics/Canvas;)V" since="28"/>
-		<method name="onDebugDrawMargins(Landroid/graphics/Canvas;Landroid/graphics/Paint;)V" since="28"/>
 		<method name="onInterceptHoverEvent(Landroid/view/MotionEvent;)Z" since="14"/>
 		<method name="onInterceptTouchEvent(Landroid/view/MotionEvent;)Z"/>
 		<method name="onRequestFocusInDescendants(ILandroid/graphics/Rect;)Z"/>
@@ -48612,7 +49007,6 @@
 		<method name="&lt;init>(II)V"/>
 		<method name="&lt;init>(Landroid/content/Context;Landroid/util/AttributeSet;)V"/>
 		<method name="&lt;init>(Landroid/view/ViewGroup$LayoutParams;)V"/>
-		<method name="onDebugDraw(Landroid/view/View;Landroid/graphics/Canvas;Landroid/graphics/Paint;)V" since="28"/>
 		<method name="resolveLayoutDirection(I)V" since="17"/>
 		<method name="setBaseAttributes(Landroid/content/res/TypedArray;II)V"/>
 		<field name="FILL_PARENT" deprecated="16"/>
@@ -50160,6 +50554,7 @@
 		<method name="getAvailableFieldClassificationAlgorithms()Ljava/util/List;" since="28"/>
 		<method name="getDefaultFieldClassificationAlgorithm()Ljava/lang/String;" since="28"/>
 		<method name="getUserData()Landroid/service/autofill/UserData;" since="28"/>
+		<method name="getUserDataId()Ljava/lang/String;" since="28"/>
 		<method name="hasEnabledAutofillServices()Z"/>
 		<method name="isAutofillSupported()Z"/>
 		<method name="isEnabled()Z"/>
@@ -50551,6 +50946,7 @@
 	</class>
 	<class name="android/view/textclassifier/TextClassification" since="26">
 		<extends name="java/lang/Object"/>
+		<implements name="android/os/Parcelable" since="28"/>
 		<method name="&lt;init>()V"/>
 		<method name="getConfidenceScore(Ljava/lang/String;)F"/>
 		<method name="getEntity(I)Ljava/lang/String;"/>
@@ -50565,6 +50961,7 @@
 		<method name="getSecondaryLabel(I)Ljava/lang/CharSequence;" since="28"/>
 		<method name="getSignature()Ljava/lang/String;" since="28"/>
 		<method name="getText()Ljava/lang/String;"/>
+		<field name="CREATOR" since="28"/>
 	</class>
 	<class name="android/view/textclassifier/TextClassification$Builder" since="26">
 		<extends name="java/lang/Object"/>
@@ -50586,7 +50983,9 @@
 		<implements name="android/os/Parcelable"/>
 		<method name="&lt;init>()V"/>
 		<method name="getDefaultLocales()Landroid/os/LocaleList;"/>
+		<method name="getReferenceTime()Ljava/util/Calendar;"/>
 		<method name="setDefaultLocales(Landroid/os/LocaleList;)Landroid/view/textclassifier/TextClassification$Options;"/>
+		<method name="setReferenceTime(Ljava/util/Calendar;)Landroid/view/textclassifier/TextClassification$Options;"/>
 		<field name="CREATOR"/>
 	</class>
 	<class name="android/view/textclassifier/TextClassificationManager" since="26">
@@ -50603,6 +51002,7 @@
 		<method name="generateLinks(Ljava/lang/CharSequence;)Landroid/view/textclassifier/TextLinks;" since="28"/>
 		<method name="generateLinks(Ljava/lang/CharSequence;Landroid/view/textclassifier/TextLinks$Options;)Landroid/view/textclassifier/TextLinks;" since="28"/>
 		<method name="getEntitiesForPreset(I)Ljava/util/Collection;" since="28"/>
+		<method name="getLogger(Landroid/view/textclassifier/logging/Logger$Config;)Landroid/view/textclassifier/logging/Logger;" since="28"/>
 		<method name="suggestSelection(Ljava/lang/CharSequence;II)Landroid/view/textclassifier/TextSelection;" since="28"/>
 		<method name="suggestSelection(Ljava/lang/CharSequence;IILandroid/os/LocaleList;)Landroid/view/textclassifier/TextSelection;"/>
 		<method name="suggestSelection(Ljava/lang/CharSequence;IILandroid/view/textclassifier/TextSelection$Options;)Landroid/view/textclassifier/TextSelection;" since="28"/>
@@ -50611,7 +51011,10 @@
 		<field name="ENTITY_PRESET_NONE" since="28"/>
 		<field name="NO_OP"/>
 		<field name="TYPE_ADDRESS"/>
+		<field name="TYPE_DATE" since="28"/>
+		<field name="TYPE_DATE_TIME" since="28"/>
 		<field name="TYPE_EMAIL"/>
+		<field name="TYPE_FLIGHT_NUMBER" since="28"/>
 		<field name="TYPE_OTHER"/>
 		<field name="TYPE_PHONE"/>
 		<field name="TYPE_UNKNOWN" since="28"/>
@@ -50630,30 +51033,41 @@
 		<extends name="java/lang/Object"/>
 		<implements name="android/os/Parcelable"/>
 		<method name="&lt;init>()V"/>
-		<method name="apply(Landroid/text/SpannableString;Ljava/util/function/Function;)Z"/>
 		<method name="getLinks()Ljava/util/Collection;"/>
+		<field name="APPLY_STRATEGY_IGNORE"/>
+		<field name="APPLY_STRATEGY_REPLACE"/>
 		<field name="CREATOR"/>
+		<field name="STATUS_DIFFERENT_TEXT"/>
+		<field name="STATUS_LINKS_APPLIED"/>
+		<field name="STATUS_NO_LINKS_APPLIED"/>
+		<field name="STATUS_NO_LINKS_FOUND"/>
 	</class>
 	<class name="android/view/textclassifier/TextLinks$Builder" since="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(Ljava/lang/String;)V"/>
-		<method name="addLink(Landroid/view/textclassifier/TextLinks$TextLink;)Landroid/view/textclassifier/TextLinks$Builder;"/>
+		<method name="addLink(IILjava/util/Map;)Landroid/view/textclassifier/TextLinks$Builder;"/>
 		<method name="build()Landroid/view/textclassifier/TextLinks;"/>
+		<method name="clearTextLinks()Landroid/view/textclassifier/TextLinks$Builder;"/>
 	</class>
 	<class name="android/view/textclassifier/TextLinks$Options" since="28">
 		<extends name="java/lang/Object"/>
 		<implements name="android/os/Parcelable"/>
 		<method name="&lt;init>()V"/>
+		<method name="fromLinkMask(I)Landroid/view/textclassifier/TextLinks$Options;"/>
+		<method name="getApplyStrategy()I"/>
 		<method name="getDefaultLocales()Landroid/os/LocaleList;"/>
 		<method name="getEntityConfig()Landroid/view/textclassifier/TextClassifier$EntityConfig;"/>
+		<method name="getSpanFactory()Ljava/util/function/Function;"/>
+		<method name="setApplyStrategy(I)Landroid/view/textclassifier/TextLinks$Options;"/>
 		<method name="setDefaultLocales(Landroid/os/LocaleList;)Landroid/view/textclassifier/TextLinks$Options;"/>
 		<method name="setEntityConfig(Landroid/view/textclassifier/TextClassifier$EntityConfig;)Landroid/view/textclassifier/TextLinks$Options;"/>
+		<method name="setSpanFactory(Ljava/util/function/Function;)Landroid/view/textclassifier/TextLinks$Options;"/>
 		<field name="CREATOR"/>
 	</class>
 	<class name="android/view/textclassifier/TextLinks$TextLink" since="28">
 		<extends name="java/lang/Object"/>
 		<implements name="android/os/Parcelable"/>
-		<method name="&lt;init>(Ljava/lang/String;IILjava/util/Map;)V"/>
+		<method name="&lt;init>()V"/>
 		<method name="getConfidenceScore(Ljava/lang/String;)F"/>
 		<method name="getEnd()I"/>
 		<method name="getEntity(I)Ljava/lang/String;"/>
@@ -50661,8 +51075,14 @@
 		<method name="getStart()I"/>
 		<field name="CREATOR"/>
 	</class>
+	<class name="android/view/textclassifier/TextLinks$TextLinkSpan" since="28">
+		<extends name="android/text/style/ClickableSpan"/>
+		<method name="&lt;init>(Landroid/view/textclassifier/TextLinks$TextLink;)V"/>
+		<method name="getTextLink()Landroid/view/textclassifier/TextLinks$TextLink;"/>
+	</class>
 	<class name="android/view/textclassifier/TextSelection" since="26">
 		<extends name="java/lang/Object"/>
+		<implements name="android/os/Parcelable" since="28"/>
 		<method name="&lt;init>()V"/>
 		<method name="getConfidenceScore(Ljava/lang/String;)F"/>
 		<method name="getEntity(I)Ljava/lang/String;"/>
@@ -50670,6 +51090,7 @@
 		<method name="getSelectionEndIndex()I"/>
 		<method name="getSelectionStartIndex()I"/>
 		<method name="getSignature()Ljava/lang/String;" since="28"/>
+		<field name="CREATOR" since="28"/>
 	</class>
 	<class name="android/view/textclassifier/TextSelection$Builder" since="26">
 		<extends name="java/lang/Object"/>
@@ -50685,6 +51106,72 @@
 		<method name="getDefaultLocales()Landroid/os/LocaleList;"/>
 		<method name="setDefaultLocales(Landroid/os/LocaleList;)Landroid/view/textclassifier/TextSelection$Options;"/>
 		<field name="CREATOR"/>
+	</class>
+	<class name="android/view/textclassifier/logging/Logger" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>(Landroid/view/textclassifier/logging/Logger$Config;)V"/>
+		<method name="getTokenIterator(Ljava/util/Locale;)Ljava/text/BreakIterator;"/>
+		<method name="isSmartSelection(Ljava/lang/String;)Z"/>
+		<method name="logSelectionActionEvent(III)V"/>
+		<method name="logSelectionActionEvent(IIILandroid/view/textclassifier/TextClassification;)V"/>
+		<method name="logSelectionModifiedEvent(II)V"/>
+		<method name="logSelectionModifiedEvent(IILandroid/view/textclassifier/TextClassification;)V"/>
+		<method name="logSelectionModifiedEvent(IILandroid/view/textclassifier/TextSelection;)V"/>
+		<method name="logSelectionStartedEvent(I)V"/>
+		<method name="writeEvent(Landroid/view/textclassifier/logging/SelectionEvent;)V"/>
+		<field name="OUT_OF_BOUNDS"/>
+		<field name="OUT_OF_BOUNDS_NEGATIVE"/>
+		<field name="WIDGET_CUSTOM_EDITTEXT"/>
+		<field name="WIDGET_CUSTOM_TEXTVIEW"/>
+		<field name="WIDGET_CUSTOM_UNSELECTABLE_TEXTVIEW"/>
+		<field name="WIDGET_EDITTEXT"/>
+		<field name="WIDGET_EDIT_WEBVIEW"/>
+		<field name="WIDGET_TEXTVIEW"/>
+		<field name="WIDGET_UNKNOWN"/>
+		<field name="WIDGET_UNSELECTABLE_TEXTVIEW"/>
+		<field name="WIDGET_WEBVIEW"/>
+	</class>
+	<class name="android/view/textclassifier/logging/Logger$Config" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V"/>
+		<method name="getPackageName()Ljava/lang/String;"/>
+		<method name="getWidgetType()Ljava/lang/String;"/>
+		<method name="getWidgetVersion()Ljava/lang/String;"/>
+	</class>
+	<class name="android/view/textclassifier/logging/SelectionEvent" since="28">
+		<extends name="java/lang/Object"/>
+		<method name="&lt;init>()V"/>
+		<method name="getDurationSincePreviousEvent()J"/>
+		<method name="getDurationSinceSessionStart()J"/>
+		<method name="getEnd()I"/>
+		<method name="getEntityType()Ljava/lang/String;"/>
+		<method name="getEventIndex()I"/>
+		<method name="getEventTime()J"/>
+		<method name="getEventType()I"/>
+		<method name="getPackageName()Ljava/lang/String;"/>
+		<method name="getSessionId()Ljava/lang/String;"/>
+		<method name="getSignature()Ljava/lang/String;"/>
+		<method name="getSmartEnd()I"/>
+		<method name="getSmartStart()I"/>
+		<method name="getStart()I"/>
+		<method name="getWidgetType()Ljava/lang/String;"/>
+		<method name="getWidgetVersion()Ljava/lang/String;"/>
+		<field name="ACTION_ABANDON"/>
+		<field name="ACTION_COPY"/>
+		<field name="ACTION_CUT"/>
+		<field name="ACTION_DRAG"/>
+		<field name="ACTION_OTHER"/>
+		<field name="ACTION_OVERTYPE"/>
+		<field name="ACTION_PASTE"/>
+		<field name="ACTION_RESET"/>
+		<field name="ACTION_SELECT_ALL"/>
+		<field name="ACTION_SHARE"/>
+		<field name="ACTION_SMART_SHARE"/>
+		<field name="EVENT_AUTO_SELECTION"/>
+		<field name="EVENT_SELECTION_MODIFIED"/>
+		<field name="EVENT_SELECTION_STARTED"/>
+		<field name="EVENT_SMART_SELECTION_MULTI"/>
+		<field name="EVENT_SMART_SELECTION_SINGLE"/>
 	</class>
 	<class name="android/view/textservice/SentenceSuggestionsInfo" since="16">
 		<extends name="java/lang/Object"/>
@@ -52927,6 +53414,7 @@
 		<method name="&lt;init>(Landroid/view/View;)V"/>
 		<method name="dismiss()V"/>
 		<method name="show(FF)V"/>
+		<method name="update()V"/>
 	</class>
 	<class name="android/widget/MediaController" since="1">
 		<extends name="android/widget/FrameLayout"/>
@@ -58199,6 +58687,7 @@
 		<method name="enqueue()Z"/>
 		<method name="get()Ljava/lang/Object;"/>
 		<method name="isEnqueued()Z"/>
+		<method name="reachabilityFence(Ljava/lang/Object;)V" since="28"/>
 	</class>
 	<class name="java/lang/ref/ReferenceQueue" since="1">
 		<extends name="java/lang/Object"/>
