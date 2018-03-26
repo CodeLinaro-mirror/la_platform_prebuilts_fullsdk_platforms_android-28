@@ -1,3 +1,4 @@
+android.app.slice.category.SLICE
 android.intent.category.ALTERNATIVE
 android.intent.category.APP_BROWSER
 android.intent.category.APP_CALCULATOR

@@ -51,6 +51,7 @@ android.hardware.strongbox_keystore
 android.hardware.telephony
 android.hardware.telephony.carrierlock
 android.hardware.telephony.cdma
+android.hardware.telephony.euicc
 android.hardware.telephony.gsm
 android.hardware.telephony.mbms
 android.hardware.touchscreen
