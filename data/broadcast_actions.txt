@@ -117,6 +117,8 @@ android.intent.action.MEDIA_SHARED
 android.intent.action.MEDIA_UNMOUNTABLE
 android.intent.action.MEDIA_UNMOUNTED
 android.intent.action.MY_PACKAGE_REPLACED
+android.intent.action.MY_PACKAGE_SUSPENDED
+android.intent.action.MY_PACKAGE_UNSUSPENDED
 android.intent.action.NEW_OUTGOING_CALL
 android.intent.action.NEW_VOICEMAIL
 android.intent.action.PACKAGES_SUSPENDED
