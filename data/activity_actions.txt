@@ -76,6 +76,7 @@ android.intent.action.SET_TIMER
 android.intent.action.SET_WALLPAPER
 android.intent.action.SHOW_ALARMS
 android.intent.action.SHOW_APP_INFO
+android.intent.action.SHOW_SUSPENDED_APP_DETAILS
 android.intent.action.SHOW_TIMERS
 android.intent.action.SNOOZE_ALARM
 android.intent.action.SYNC
