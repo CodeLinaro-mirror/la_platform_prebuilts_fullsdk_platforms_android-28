@@ -42200,10 +42200,7 @@
 		<field name="KEY_CONFIG_PLANS_PACKAGE_OVERRIDE_STRING" since="28"/>
 		<field name="KEY_CONFIG_TELEPHONY_USE_OWN_NUMBER_FOR_VOICEMAIL_BOOL" since="28"/>
 		<field name="KEY_CSP_ENABLED_BOOL"/>
-		<field name="KEY_DATA_LIMIT_NOTIFICATION_BOOL" since="28"/>
 		<field name="KEY_DATA_LIMIT_THRESHOLD_BYTES_LONG" since="26"/>
-		<field name="KEY_DATA_RAPID_NOTIFICATION_BOOL" since="28"/>
-		<field name="KEY_DATA_WARNING_NOTIFICATION_BOOL" since="28"/>
 		<field name="KEY_DATA_WARNING_THRESHOLD_BYTES_LONG" since="26"/>
 		<field name="KEY_DEFAULT_SIM_CALL_MANAGER_STRING"/>
 		<field name="KEY_DEFAULT_VM_NUMBER_STRING" since="26"/>
