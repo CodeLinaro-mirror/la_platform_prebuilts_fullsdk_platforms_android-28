@@ -7171,7 +7171,6 @@
 		<method name="isCallerNeeded()Z"/>
 		<field name="CREATOR"/>
 		<field name="EXTRA_RANGE_VALUE"/>
-		<field name="EXTRA_SLIDER_VALUE" deprecated="28"/>
 		<field name="EXTRA_TOGGLE_STATE"/>
 		<field name="HINT_ACTIONS"/>
 		<field name="HINT_ERROR"/>
@@ -7198,7 +7197,6 @@
 		<field name="SUBTYPE_MILLIS"/>
 		<field name="SUBTYPE_PRIORITY"/>
 		<field name="SUBTYPE_RANGE"/>
-		<field name="SUBTYPE_SLIDER" deprecated="28"/>
 		<field name="SUBTYPE_SOURCE"/>
 		<field name="SUBTYPE_TOGGLE"/>
 		<field name="SUBTYPE_VALUE"/>
@@ -7206,7 +7204,6 @@
 	<class name="android/app/slice/Slice$Builder" since="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>(Landroid/app/slice/Slice$Builder;)V"/>
-		<method name="&lt;init>(Landroid/net/Uri;)V" deprecated="28"/>
 		<method name="&lt;init>(Landroid/net/Uri;Landroid/app/slice/SliceSpec;)V"/>
 		<method name="addAction(Landroid/app/PendingIntent;Landroid/app/slice/Slice;Ljava/lang/String;)Landroid/app/slice/Slice$Builder;"/>
 		<method name="addBundle(Landroid/os/Bundle;Ljava/lang/String;Ljava/util/List;)Landroid/app/slice/Slice$Builder;"/>
@@ -7217,10 +7214,8 @@
 		<method name="addRemoteInput(Landroid/app/RemoteInput;Ljava/lang/String;Ljava/util/List;)Landroid/app/slice/Slice$Builder;"/>
 		<method name="addSubSlice(Landroid/app/slice/Slice;Ljava/lang/String;)Landroid/app/slice/Slice$Builder;"/>
 		<method name="addText(Ljava/lang/CharSequence;Ljava/lang/String;Ljava/util/List;)Landroid/app/slice/Slice$Builder;"/>
-		<method name="addTimestamp(JLjava/lang/String;Ljava/util/List;)Landroid/app/slice/Slice$Builder;" deprecated="28"/>
 		<method name="build()Landroid/app/slice/Slice;"/>
 		<method name="setCallerNeeded(Z)Landroid/app/slice/Slice$Builder;"/>
-		<method name="setSpec(Landroid/app/slice/SliceSpec;)Landroid/app/slice/Slice$Builder;" deprecated="28"/>
 	</class>
 	<class name="android/app/slice/SliceItem" since="28">
 		<extends name="java/lang/Object"/>
@@ -7232,11 +7227,11 @@
 		<method name="getHints()Ljava/util/List;"/>
 		<method name="getIcon()Landroid/graphics/drawable/Icon;"/>
 		<method name="getInt()I"/>
+		<method name="getLong()J"/>
 		<method name="getRemoteInput()Landroid/app/RemoteInput;"/>
 		<method name="getSlice()Landroid/app/slice/Slice;"/>
 		<method name="getSubType()Ljava/lang/String;"/>
 		<method name="getText()Ljava/lang/CharSequence;"/>
-		<method name="getTimestamp()J"/>
 		<method name="hasHint(Ljava/lang/String;)Z"/>
 		<field name="CREATOR"/>
 		<field name="FORMAT_ACTION"/>
@@ -7247,14 +7242,11 @@
 		<field name="FORMAT_REMOTE_INPUT"/>
 		<field name="FORMAT_SLICE"/>
 		<field name="FORMAT_TEXT"/>
-		<field name="FORMAT_TIMESTAMP" deprecated="28"/>
 	</class>
 	<class name="android/app/slice/SliceManager" since="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
-		<method name="bindSlice(Landroid/content/Intent;Ljava/util/List;)Landroid/app/slice/Slice;" deprecated="28"/>
 		<method name="bindSlice(Landroid/content/Intent;Ljava/util/Set;)Landroid/app/slice/Slice;"/>
-		<method name="bindSlice(Landroid/net/Uri;Ljava/util/List;)Landroid/app/slice/Slice;" deprecated="28"/>
 		<method name="bindSlice(Landroid/net/Uri;Ljava/util/Set;)Landroid/app/slice/Slice;"/>
 		<method name="checkSlicePermission(Landroid/net/Uri;II)I"/>
 		<method name="getPinnedSlices()Ljava/util/List;"/>
@@ -7262,7 +7254,6 @@
 		<method name="getSliceDescendants(Landroid/net/Uri;)Ljava/util/Collection;"/>
 		<method name="grantSlicePermission(Ljava/lang/String;Landroid/net/Uri;)V"/>
 		<method name="mapIntentToUri(Landroid/content/Intent;)Landroid/net/Uri;"/>
-		<method name="pinSlice(Landroid/net/Uri;Ljava/util/List;)V" deprecated="28"/>
 		<method name="pinSlice(Landroid/net/Uri;Ljava/util/Set;)V"/>
 		<method name="revokeSlicePermission(Ljava/lang/String;Landroid/net/Uri;)V"/>
 		<method name="unpinSlice(Landroid/net/Uri;)V"/>
@@ -7280,7 +7271,6 @@
 		<extends name="android/content/ContentProvider"/>
 		<method name="&lt;init>()V"/>
 		<method name="&lt;init>([Ljava/lang/String;)V"/>
-		<method name="onBindSlice(Landroid/net/Uri;Ljava/util/List;)Landroid/app/slice/Slice;" deprecated="28"/>
 		<method name="onBindSlice(Landroid/net/Uri;Ljava/util/Set;)Landroid/app/slice/Slice;"/>
 		<method name="onCreatePermissionRequest(Landroid/net/Uri;)Landroid/app/PendingIntent;"/>
 		<method name="onGetSliceDescendants(Landroid/net/Uri;)Ljava/util/Collection;"/>
@@ -42210,10 +42200,7 @@
 		<field name="KEY_CONFIG_PLANS_PACKAGE_OVERRIDE_STRING" since="28"/>
 		<field name="KEY_CONFIG_TELEPHONY_USE_OWN_NUMBER_FOR_VOICEMAIL_BOOL" since="28"/>
 		<field name="KEY_CSP_ENABLED_BOOL"/>
-		<field name="KEY_DATA_LIMIT_NOTIFICATION_BOOL" since="28"/>
 		<field name="KEY_DATA_LIMIT_THRESHOLD_BYTES_LONG" since="26"/>
-		<field name="KEY_DATA_RAPID_NOTIFICATION_BOOL" since="28"/>
-		<field name="KEY_DATA_WARNING_NOTIFICATION_BOOL" since="28"/>
 		<field name="KEY_DATA_WARNING_THRESHOLD_BYTES_LONG" since="26"/>
 		<field name="KEY_DEFAULT_SIM_CALL_MANAGER_STRING"/>
 		<field name="KEY_DEFAULT_VM_NUMBER_STRING" since="26"/>
@@ -42568,7 +42555,6 @@
 	<class name="android/telephony/NetworkScan" since="28">
 		<extends name="java/lang/Object"/>
 		<method name="&lt;init>()V"/>
-		<method name="stop()V" deprecated="28"/>
 		<method name="stopScan()V"/>
 		<field name="ERROR_INTERRUPTED"/>
 		<field name="ERROR_INVALID_SCAN"/>
@@ -43032,7 +43018,6 @@
 		<method name="isVoicemailVibrationEnabled(Landroid/telecom/PhoneAccountHandle;)Z" since="24"/>
 		<method name="isWorldPhone()Z" since="23"/>
 		<method name="listen(Landroid/telephony/PhoneStateListener;I)V"/>
-		<method name="requestNetworkScan(Landroid/telephony/NetworkScanRequest;Landroid/telephony/TelephonyScanManager$NetworkScanCallback;)Landroid/telephony/NetworkScan;" since="28" deprecated="28"/>
 		<method name="requestNetworkScan(Landroid/telephony/NetworkScanRequest;Ljava/util/concurrent/Executor;Landroid/telephony/TelephonyScanManager$NetworkScanCallback;)Landroid/telephony/NetworkScan;" since="28"/>
 		<method name="sendDialerSpecialCode(Ljava/lang/String;)V" since="26"/>
 		<method name="sendEnvelopeWithStatus(Ljava/lang/String;)Ljava/lang/String;" since="21"/>
