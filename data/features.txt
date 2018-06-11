@@ -79,6 +79,7 @@ android.software.activities_on_secondary_displays
 android.software.app_widgets
 android.software.autofill
 android.software.backup
+android.software.cant_save_state
 android.software.companion_device_setup
 android.software.connectionservice
 android.software.device_admin
